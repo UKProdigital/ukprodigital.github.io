@@ -113,8 +113,11 @@ footer{padding:34px 0 42px;background:#fff}
 .foot{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:flex-start;font-size:13px;color:var(--muted)}
 .foot a{color:var(--ink)}
 .legal{max-width:720px;margin-top:14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.billboard-band{padding:34px 0 0}
+.billboard-band a{display:block}
+.billboard-band img{display:block;width:100%;height:auto}
 @media(max-width:960px){.sample-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pack-grid{grid-template-columns:1fr}.signup-grid{grid-template-columns:1fr;gap:28px}}
-@media(max-width:640px){body{font-size:16px}.hero{padding:54px 0 44px}.bar{align-items:flex-start;padding:12px 0;flex-direction:column;gap:8px}nav{width:100%;gap:4px}nav a{font-size:13px;padding:8px 8px}nav a.cta{padding:8px 11px}.section{padding:52px 0}.section-head{grid-template-columns:1fr;gap:6px}.num{padding-top:0}.sample-grid{grid-template-columns:1fr}.signup-grid{gap:24px}.form{padding:20px 16px}.pack{padding:20px}.licence-table{font-size:13px}.licence-table th,.licence-table td{padding:9px 8px}.scope-box{padding:20px}}
+@media(max-width:640px){body{font-size:16px}.billboard-band{padding:22px 0 0}.hero{padding:54px 0 44px}.bar{align-items:flex-start;padding:12px 0;flex-direction:column;gap:8px}nav{width:100%;gap:4px}nav a{font-size:13px;padding:8px 8px}nav a.cta{padding:8px 11px}.section{padding:52px 0}.section-head{grid-template-columns:1fr;gap:6px}.num{padding-top:0}.sample-grid{grid-template-columns:1fr}.signup-grid{gap:24px}.form{padding:20px 16px}.pack{padding:20px}.licence-table{font-size:13px}.licence-table th,.licence-table td{padding:9px 8px}.scope-box{padding:20px}}
 @media(max-width:700px){.licence-table thead{display:none}.licence-table,.licence-table tbody,.licence-table tr,.licence-table td{display:block;width:100%}.licence-table tr{border:1px solid var(--line);margin-bottom:10px}.licence-table td{border:0;padding:8px 12px}.licence-table td:first-child{font-weight:bold;border-bottom:1px solid var(--line)}}
 </style>
 </head>
@@ -149,6 +152,12 @@ footer{padding:34px 0 42px;background:#fff}
       <span>One payment. No subscription, no account, no recurring charge.</span>
       <span>Licence editions for teams and clients</span>
     </div>
+  </div>
+</section>
+
+<section class="billboard-band" aria-label="Subscription rules billboard">
+  <div class="wrap">
+    <a href="#subscription-rules"><img src="images/billboard-subscription-rules-2027.png" width="1600" height="900" alt="Roadside billboard reading: New subscription rules from 1 January 2027. 102 pages. 29 templates. £49 one-off. Free one-page checklist. ukprodigital.github.io"></a>
   </div>
 </section>
 
@@ -253,6 +262,29 @@ footer{padding:34px 0 42px;background:#fff}
       </div>
     </div>
     <div class="pack-grid">
+
+      <article class="pack" id="subscription-rules">
+        <div class="pack-top">
+          <div><span class="tag">Subscriptions &middot; UK-wide</span><h3>Consumer Subscription Rules Pack for UK Small Firms 2027</h3></div>
+          <div class="price">£49<small>single-business licence</small></div>
+        </div>
+        <p class="included"><strong>What's included:</strong> 102 pages, 29 templates and 3 Excel workbooks (22 files in the paid zip).</p>
+        <p>New UK subscription rules start on 1 January 2027. For owners and managers of UK firms with 2 to 20 staff that sell memberships, monthly plans, software, boxes, coaching or clubs to consumers.</p>
+        <ul>
+          <li>A 34-page plain-English guide and a 49-duty audit workbook.</li>
+          <li>29 fill-in templates and notices, a renewal calendar and reminder templates, an evidence log, cooling-off register, refund calculator, staff scripts and complaint procedure.</li>
+          <li>FAQ, glossary and sources appendix.</li>
+        </ul>
+        <p class="fine">Law: Digital Markets, Competition and Consumers Act 2024 (Part 4, Chapter 2) and the Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (SI 2026/1275), in force 1 January 2027, with the final Department for Business and Trade guidance updated 10 December 2026. UK-wide. Law stated as at 18 December 2026. General information, not legal advice. Single-business licence: one business. One-off payment, VAT included.</p>
+        <div class="pack-links">
+          <a class="btn" href="https://payhip.com/b/xnCqX" target="_blank" rel="noopener">View the pack &mdash; £49</a>
+          <a class="textlink" href="https://payhip.com/b/OWFfV" target="_blank" rel="noopener">Firm/adviser licence, up to five named users in one firm &mdash; £149</a>
+          <a class="textlink" href="https://payhip.com/b/uz6mU" target="_blank" rel="noopener">Free one-page Subscription Rules Pre-Launch Checklist</a>
+          <a class="textlink" href="https://ukprodigital.gumroad.com/l/consumer-subscription-rules-pack" target="_blank" rel="noopener">Also on Gumroad</a>
+          <a class="textlink" href="https://ukprodigital.gumroad.com/l/consumer-subscription-rules-pack-firm" target="_blank" rel="noopener">Firm licence on Gumroad</a>
+          <a class="textlink" href="https://ukprodigital.gumroad.com/l/free-subscription-rules-checklist" target="_blank" rel="noopener">Free checklist on Gumroad</a>
+        </div>
+      </article>
 
       <article class="pack">
         <div class="pack-top">
@@ -412,6 +444,8 @@ footer{padding:34px 0 42px;background:#fff}
         <tr><td>Accountancy AML Pack</td><td>Firm Licence, up to 10 offices</td><td>£399</td><td><a href="https://payhip.com/b/oa5Fr" target="_blank" rel="noopener">payhip.com/b/oa5Fr</a></td></tr>
         <tr><td>When Someone Dies</td><td>Branch Licence, one branch, up to 200 families</td><td>£99</td><td><a href="https://payhip.com/b/oD8Fy" target="_blank" rel="noopener">payhip.com/b/oD8Fy</a></td></tr>
         <tr><td>Pension &amp; IHT Executor Pack 2027</td><td>Firm Licence, editable Word, up to 200 families</td><td>£149</td><td><a href="https://payhip.com/b/ljqPO" target="_blank" rel="noopener">payhip.com/b/ljqPO</a></td></tr>
+        <tr><td>Consumer Subscription Rules Pack for UK Small Firms 2027</td><td>Single-business licence</td><td>£49</td><td><a href="https://payhip.com/b/xnCqX" target="_blank" rel="noopener">payhip.com/b/xnCqX</a></td></tr>
+        <tr><td>Consumer Subscription Rules Pack for UK Small Firms 2027</td><td>Firm/adviser licence, up to five named users in one firm</td><td>£149</td><td><a href="https://payhip.com/b/OWFfV" target="_blank" rel="noopener">payhip.com/b/OWFfV</a></td></tr>
       </tbody>
     </table>
   </div>
