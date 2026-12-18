@@ -1,0 +1,32 @@
+name: Deploy homepage update
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-homepage.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download files
+        run: |
+          set -euo pipefail
+          curl -fsS -X POST -o /tmp/index.html https://temp.sh/rEDVn/index.html
+          echo "8681971fa7230c2ca6e9f5c223f38cd0994bde093a46bfa49ae08990062fd697  /tmp/index.html" | sha256sum -c -
+          curl -fsS -X POST -o /tmp/billboard.png https://temp.sh/LPShs/billboard-subscription-rules-2027.png
+          echo "7ddd8d76866cef509b80384622382bc9c1bad4952586846a61d7f018d916d0be  /tmp/billboard.png" | sha256sum -c -
+          mkdir -p images
+          cp /tmp/billboard.png images/billboard-subscription-rules-2027.png
+          cp /tmp/index.html index.html
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "UK Pro Digital"
+          git config user.email "UKProdigital@gmail.com"
+          git add index.html images/billboard-subscription-rules-2027.png
+          git commit -m "Add Consumer Subscription Rules Pack 2027 card, licence rows and homepage billboard"
+          git push
