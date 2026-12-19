@@ -1,0 +1,82 @@
+name: Deploy video gallery
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-video-gallery.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download and verify site files
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o /tmp/ukpd-text.zip https://temp.sh/hQuJi/ukpd-text.zip
+          echo "47289bf004e725214ed9499f0b963894ec837d28adef9e4be45b369dfb938ce8  /tmp/ukpd-text.zip" | sha256sum -c -
+          unzip -oq /tmp/ukpd-text.zip -d .
+          mkdir -p videos
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/00-executor-pack-square.mp4" "https://temp.sh/RPHii/00-executor-pack-square.mp4"
+          echo "8c0a60b8fb192b3b4ce954ebb6e7bc3f631f20e8658840bad548ec5a5a1b4010  videos/00-executor-pack-square.mp4" | sha256sum -c -
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/00-executor-pack-vertical.mp4" "https://temp.sh/fIVtC/00-executor-pack-vertical.mp4"
+          echo "8b72ed6d76ebd26700cb7986fbe0c816ce958a3ee04f959d69678725f6934d6e  videos/00-executor-pack-vertical.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wmALB48S7f1Y/01-first-conversation-square.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/01-first-conversation-square.mp4" "$dl"
+          echo "23939e9cf4aae3da912eadd50c3d6945c0c9e67c4803e8d69781a29a30236a77  videos/01-first-conversation-square.mp4" | sha256sum -c -
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/01-first-conversation-vertical.mp4" "https://temp.sh/ROmVZ/01-first-conversation-vertical.mp4"
+          echo "65fd94b3df2b55a4688e37134d78b49979f343cf36007096489e553661a92ee0  videos/01-first-conversation-vertical.mp4" | sha256sum -c -
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/02-when-someone-dies-square.mp4" "https://temp.sh/FnuHH/02-when-someone-dies-square.mp4"
+          echo "8144bda08e04148453d95335dae9cf4226dbd4218d0735d5a42907f31bc3a0ea  videos/02-when-someone-dies-square.mp4" | sha256sum -c -
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/02-when-someone-dies-vertical.mp4" "https://temp.sh/aSUQP/02-when-someone-dies-vertical.mp4"
+          echo "92a8614b0c3e4ff5b282eb124e9e5682ac467ba34f3c73282bd393ce5183b973  videos/02-when-someone-dies-vertical.mp4" | sha256sum -c -
+          curl -fsS --retry 5 --retry-delay 3 --max-time 120 -X POST -o "videos/03-ai-governance-square.mp4" "https://temp.sh/nmjlX/03-ai-governance-square.mp4"
+          echo "931a46f0c5a8a3403cd46d442060d03759b2b8f4832aafe729c2df39c5d1e7a8  videos/03-ai-governance-square.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wqAzBw8E7RiC/03-ai-governance-vertical.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/03-ai-governance-vertical.mp4" "$dl"
+          echo "0cd293200dde23d726d50be2e0e870cfa063e83ae731970d5aa99bf9ab318acf  videos/03-ai-governance-vertical.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wKAOBf8l7ORJ/04-shift-manager-square.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/04-shift-manager-square.mp4" "$dl"
+          echo "65e526819293519528871790dcd45fa69ce44a956e62e938bfda1c35db0e2bf4  videos/04-shift-manager-square.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wxAeBc8P7hF8/04-shift-manager-vertical.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/04-shift-manager-vertical.mp4" "$dl"
+          echo "92326c827666bf71c67fdf099f1ac9775b44d2cffd32ff7dfdb1085239198907  videos/04-shift-manager-vertical.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wGAnB6867JrB/05-accountancy-practice-square.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/05-accountancy-practice-square.mp4" "$dl"
+          echo "f4b46e42a2fe622ca288e0a935d5d67c71368247119d65a23872522cd18c020b  videos/05-accountancy-practice-square.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/w5AfBC8R7IGd/05-accountancy-practice-vertical.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/05-accountancy-practice-vertical.mp4" "$dl"
+          echo "30ce83f79c48f8f744f3a128fb7ca79a57eafbfb64480ba8e1452b91fbb11107  videos/05-accountancy-practice-vertical.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/w3A7B0847lk5/06-letting-agency-square.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/06-letting-agency-square.mp4" "$dl"
+          echo "60230abd417fe5f85a2224510ebc471d9b9e757762ce84fd1a072d6f2fda43fd  videos/06-letting-agency-square.mp4" | sha256sum -c -
+          page=$(curl -fsS -L --retry 5 --retry-delay 3 --max-time 90 -A "Mozilla/5.0" "https://tmpfiles.org/wfAbBK8A7V4O/06-letting-agency-vertical.mp4")
+          dl=$(printf "%s" "$page" | grep -oE "https://tmpfiles.org/dl/[^\" ]+" | head -1)
+          test -n "$dl"
+          curl -fsS -L --retry 5 --retry-delay 3 --max-time 120 -A "Mozilla/5.0" -e "https://tmpfiles.org/" -o "videos/06-letting-agency-vertical.mp4" "$dl"
+          echo "b6c0539a2d7c74d062d43e1882e31c984f084c860b17142253e7084f7462e5a3  videos/06-letting-agency-vertical.mp4" | sha256sum -c -
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "UK Pro Digital"
+          git config user.email "UKProdigital@gmail.com"
+          git add videos videos.html videos.css videos.js index.html guides.html guides sitemap.xml images/video-posters
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Add 30-second pack video gallery and campaign site updates"
+          git push
