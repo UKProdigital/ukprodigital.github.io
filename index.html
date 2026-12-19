@@ -116,6 +116,13 @@ footer{padding:34px 0 42px;background:#fff}
 .billboard-band{padding:34px 0 0}
 .billboard-band a{display:block}
 .billboard-band img{display:block;width:100%;height:auto}
+.video-band{padding:24px 0;background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.video-band-inner{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}
+.video-band .kicker{margin-bottom:10px}
+.video-band h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.video-band p{font-size:15px;color:#333;margin:0}
+.video-band .actions{margin:0;justify-content:flex-end}
+@media(max-width:800px){.video-band-inner{grid-template-columns:1fr}.video-band .actions{justify-content:flex-start}}
 @media(max-width:960px){.sample-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pack-grid{grid-template-columns:1fr}.signup-grid{grid-template-columns:1fr;gap:28px}}
 @media(max-width:640px){body{font-size:16px}.billboard-band{padding:22px 0 0}.hero{padding:54px 0 44px}.bar{align-items:flex-start;padding:12px 0;flex-direction:column;gap:8px}nav{width:100%;gap:4px}nav a{font-size:13px;padding:8px 8px}nav a.cta{padding:8px 11px}.section{padding:52px 0}.section-head{grid-template-columns:1fr;gap:6px}.num{padding-top:0}.sample-grid{grid-template-columns:1fr}.signup-grid{gap:24px}.form{padding:20px 16px}.pack{padding:20px}.licence-table{font-size:13px}.licence-table th,.licence-table td{padding:9px 8px}.scope-box{padding:20px}}
 @media(max-width:700px){.licence-table thead{display:none}.licence-table,.licence-table tbody,.licence-table tr,.licence-table td{display:block;width:100%}.licence-table tr{border:1px solid var(--line);margin-bottom:10px}.licence-table td{border:0;padding:8px 12px}.licence-table td:first-child{font-weight:bold;border-bottom:1px solid var(--line)}}
@@ -128,6 +135,7 @@ footer{padding:34px 0 42px;background:#fff}
     <a class="wordmark" href="#top">UK Pro Digital</a>
     <nav aria-label="Main">
       <a href="#samples">Free samples</a>
+      <a href="videos.html">Videos</a>
       <a href="guides.html">Guides</a>
       <a href="#packs">Packs</a>
       <a href="#licences">Licences</a>
@@ -148,7 +156,7 @@ footer{padding:34px 0 42px;background:#fff}
       <a class="btn btn-outline" href="#packs">See the packs</a>
     </div>
     <div class="facts">
-      <span>Free five-page sample of every pack</span>
+      <span>Free five-page samples and previews</span>
       <span>One payment. No subscription, no account, no recurring charge.</span>
       <span>Licence editions for teams and clients</span>
     </div>
@@ -158,6 +166,20 @@ footer{padding:34px 0 42px;background:#fff}
 <section class="billboard-band" aria-label="Subscription rules billboard">
   <div class="wrap">
     <a href="#subscription-rules"><img src="images/billboard-subscription-rules-2027.png" width="1600" height="900" alt="Roadside billboard reading: New subscription rules from 1 January 2027. 102 pages. 29 templates. £49 one-off. Free one-page checklist. ukprodigital.github.io"></a>
+  </div>
+</section>
+
+<section class="video-band" aria-label="30-second pack videos">
+  <div class="wrap video-band-inner">
+    <div>
+      <div class="kicker">New: 30-second pack videos</div>
+      <h2>Watch the pack first. It takes 30 seconds.</h2>
+      <p>Seven short videos show who each pack is for, what is inside and the one-off price. Then read the free sample, or go straight to the pack.</p>
+    </div>
+    <div class="actions">
+      <a class="btn" href="videos.html?utm_source=site&amp;utm_medium=homepage_band&amp;utm_campaign=30-seconds-each&amp;utm_content=watch-videos">Watch the videos</a>
+      <a class="btn btn-outline" href="#samples">Free samples</a>
+    </div>
   </div>
 </section>
 
@@ -350,10 +372,10 @@ footer{padding:34px 0 42px;background:#fff}
           <div><span class="tag">Firms &middot; AI</span><h3>AI Governance Pack for UK Small Firms</h3></div>
           <div class="price">£149<small>single firm</small></div>
         </div>
-        <p class="included"><strong>What's included:</strong> 20 editable Word documents, 4 Excel workbooks and a 73-page PDF.</p>
+        <p class="included"><strong>What's included:</strong> 20 editable Word documents, 4 Excel workbooks and a 74-page PDF.</p>
         <p>The written answer to the AI questions clients, insurers and tender panels ask, with a 30-day plan to put it in place.</p>
         <ul>
-          <li>20 editable Word documents, four Excel workbooks and a 73-page PDF.</li>
+          <li>20 editable Word documents, four Excel workbooks and a 74-page PDF.</li>
           <li>AI use policy, tool inventory, new-tool checklist, risk register, incident procedure, training records and client statement.</li>
           <li>A one-page Start here sheet, a 30-day plan, source list and change log.</li>
         </ul>
@@ -469,7 +491,7 @@ footer{padding:34px 0 42px;background:#fff}
   <div class="wrap">
     <div class="foot">
       <div><strong>UK Pro Digital</strong><br>Postal address on request<br><a href="mailto:UKProdigital@gmail.com">UKProdigital@gmail.com</a></div>
-      <div><a href="#samples">Free samples</a> &nbsp;&middot;&nbsp; <a href="guides.html">Guides</a> &nbsp;&middot;&nbsp; <a href="#packs">Packs</a> &nbsp;&middot;&nbsp; <a href="#licences">Licences</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy notice</a> &nbsp;&middot;&nbsp; <a href="https://payhip.com/UKProdigital/blog/news/terms-of-sale" target="_blank" rel="noopener">Terms of sale</a> &nbsp;&middot;&nbsp; <a href="https://payhip.com/UKProdigital" target="_blank" rel="noopener">Payhip store</a> &nbsp;&middot;&nbsp; <a href="https://ukprodigital.gumroad.com" target="_blank" rel="noopener">Gumroad shop</a></div>
+      <div><a href="#samples">Free samples</a> &nbsp;&middot;&nbsp; <a href="videos.html">Videos</a> &nbsp;&middot;&nbsp; <a href="guides.html">Guides</a> &nbsp;&middot;&nbsp; <a href="#packs">Packs</a> &nbsp;&middot;&nbsp; <a href="#licences">Licences</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy notice</a> &nbsp;&middot;&nbsp; <a href="https://payhip.com/UKProdigital/blog/news/terms-of-sale" target="_blank" rel="noopener">Terms of sale</a> &nbsp;&middot;&nbsp; <a href="https://payhip.com/UKProdigital" target="_blank" rel="noopener">Payhip store</a> &nbsp;&middot;&nbsp; <a href="https://ukprodigital.gumroad.com" target="_blank" rel="noopener">Gumroad shop</a></div>
     </div>
     <div class="legal">This site is general information, not legal, tax or financial advice. &copy; 2026 UK Pro Digital. Prices include VAT. One-off payment; no subscription, no account and no recurring charge. Free samples are delivered by email after you confirm your email address.</div>
   </div>
@@ -518,6 +540,11 @@ footer{padding:34px 0 42px;background:#fff}
   var select = document.getElementById('sample');
   var status = document.getElementById('form-status');
   var btn = document.getElementById('submit-btn');
+
+  var querySample = new URLSearchParams(window.location.search).get('sample');
+  if (querySample && samples[querySample]) {
+    select.value = querySample;
+  }
 
   Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function(button){
     button.addEventListener('click', function(){
