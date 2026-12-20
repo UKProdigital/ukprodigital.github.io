@@ -168,8 +168,13 @@ Gumroad range note (not a fault, for information): Gumroad has no listing for Th
 3. **Payhip** — add the licence/refund/Terms wording to the three listings above (`nvFhc`, `50kia`, `ZLKkv`), and check that NEWYEAR10 shows its end date in the Payhip coupon dashboard.
 4. **Gumroad prices** — say whether paid Gumroad listings should be 5/6 of Payhip or stay at full price. Prices were left unchanged.
 
+## Publishing fix
+
+The first push (commit `3e5da0b`) failed the GitHub Pages Jekyll build. The site is plain HTML, CSS and JS, so `.nojekyll` was added (commit `efcbbbc`) to skip Jekyll and publish the files as they are. The Pages build then succeeded and the two live blog pages were retested at 390 × 844: HTTP 200, new pack names present, no console errors, no failed requests, no sideways scroll.
+
 ## Files changed and pushed to `main`
 
 - `blog/what-an-executor-does.html` — correct paid pack name (A1).
 - `blog/the-conversation-you-keep-putting-off-at-work.html` — correct pack name (A2).
 - `bot-team/site-sweep-2026-12-20.md` — this record.
+- `.nojekyll` — lets GitHub Pages publish the static site without Jekyll.
