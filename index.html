@@ -85,6 +85,11 @@ nav a.cta:hover{background:var(--deep)}
 .status.show{display:block}
 .status.ok{background:#eef6f0;border-color:var(--deep)}
 .status.err{background:#fff1ee;border-color:#9b2c1a}
+.form .ml-block-success{margin-top:0}
+.form .ml-server-error{margin-top:12px;font-size:14px;line-height:1.5;padding:12px;border:1px solid #9b2c1a;background:#fff1ee;color:var(--ink)}
+.form .ml-field-error-message{display:none;font-size:13px;color:#9b2c1a;margin:-10px 0 12px}
+.form .ml-error .ml-field-error-message{display:block}
+.form .ml-error input[type=text],.form .ml-error input[type=email],.form .ml-error select{border-color:#9b2c1a}
 .pack-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .pack{border:1px solid var(--line);background:#fff;padding:24px;display:flex;flex-direction:column}
 .pack-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:10px}
@@ -246,31 +251,52 @@ footer{padding:34px 0 42px;background:#fff}
         <li>Unsubscribe from every email in one click.</li>
       </ul>
     </div>
-    <form class="form" id="signup-form" novalidate>
-      <label for="first-name">First name</label>
-      <input id="first-name" name="name" type="text" autocomplete="given-name" maxlength="80" required>
+    <div class="form ml-subscribe-form ml-subscribe-form-207081962225010418" id="mlb2-207081962225010418">
+      <form class="ml-block-form" id="signup-form" action="https://assets.mailerlite.com/jsonp/2872689/forms/207081962225010418/subscribe" data-code="DFFWtF" method="post" novalidate>
+        <div class="ml-field-name">
+          <label for="first-name">First name</label>
+          <input id="first-name" name="fields[name]" type="text" autocomplete="given-name" maxlength="80" required>
+          <span class="ml-field-error-message"></span>
+        </div>
 
-      <label for="email">Email address</label>
-      <input id="email" name="email" type="email" autocomplete="email" maxlength="160" required>
+        <div class="ml-field-email">
+          <label for="email">Email address</label>
+          <input id="email" name="fields[email]" type="email" autocomplete="email" maxlength="160" required>
+          <span class="ml-field-error-message"></span>
+        </div>
 
-      <label for="sample">Which free sample do you want?</label>
-      <select id="sample" name="sample" required>
-        <option value="death">When Someone Dies — first five pages</option>
-        <option value="pension">Pension &amp; Inheritance Tax — five-page sample</option>
-        <option value="talk">The First Conversation — first five pages</option>
-        <option value="ai">AI Governance Pack — free preview</option>
-        <option value="shift">Shift Handover Log — template, example and guide</option>
-      </select>
+        <label for="sample">Which free sample do you want?</label>
+        <select id="sample" required>
+          <option value="death">When Someone Dies — first five pages</option>
+          <option value="pension">Pension &amp; Inheritance Tax — five-page sample</option>
+          <option value="talk">The First Conversation — first five pages</option>
+          <option value="ai">AI Governance Pack — free preview</option>
+          <option value="shift">Shift Handover Log — template, example and guide</option>
+        </select>
 
-      <label class="consent" for="consent">
-        <input id="consent" name="consent" type="checkbox" required>
-        <span>Yes, email me my free sample and occasional UK Pro Digital updates. I understand I can unsubscribe at any time. I have read the <a href="privacy.html">privacy notice</a>.</span>
-      </label>
+        <label class="consent" for="consent">
+          <input id="consent" type="checkbox" required>
+          <span>Yes, email me my free sample and occasional UK Pro Digital updates. I understand I can unsubscribe at any time. I have read the <a href="privacy.html">privacy notice</a>.</span>
+        </label>
 
-      <button class="btn" type="submit" id="submit-btn">Send my free sample</button>
-      <p class="form-note">We use your details only to send the sample and the updates you ask for. Postal address on request. Questions? <a href="mailto:UKProdigital@gmail.com">UKProdigital@gmail.com</a>.</p>
-      <div class="status" id="form-status" role="status" aria-live="polite"></div>
-    </form>
+        <input type="hidden" name="fields[sample]" id="ml-sample">
+        <input type="hidden" name="fields[sample_url]" id="ml-sample-url">
+        <input type="hidden" name="fields[sample_code]" id="ml-sample-code">
+        <input type="hidden" name="fields[sample_pack]" id="ml-sample-pack">
+        <input type="hidden" name="fields[sample_pack_url]" id="ml-sample-pack-url">
+        <input type="hidden" name="fields[signup_source]" value="landing-page">
+        <input type="hidden" name="fields[consent_version]" value="2026-12-17-v1">
+        <input type="hidden" name="fields[consent]" value="Yes - unticked box ticked by visitor on landing page">
+
+        <button class="btn primary" type="submit" id="submit-btn">Send my free sample</button>
+        <button disabled="disabled" style="display: none;" type="button" class="btn loading">Sending...</button>
+        <p class="form-note">We use your details only to send the sample and the updates you ask for. Postal address on request. Questions? <a href="mailto:UKProdigital@gmail.com">UKProdigital@gmail.com</a>.</p>
+        <div class="ml-server-error" id="form-status" role="alert" style="display: none;"></div>
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticsrf" value="true">
+      </form>
+      <div class="ml-block-success status ok" role="status" aria-live="polite" style="display: none;">Almost there. Check your inbox for a confirmation email from UK Pro Digital. Click the link in it and your sample will arrive. If it is not there in a few minutes, check your junk folder.</div>
+    </div>
   </div>
 </section>
 
@@ -498,6 +524,7 @@ footer{padding:34px 0 42px;background:#fff}
   </div>
 </footer>
 
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js"></script>
 <script>
 (function(){
   var samples = {
@@ -539,72 +566,72 @@ footer{padding:34px 0 42px;background:#fff}
   };
   var form = document.getElementById('signup-form');
   var select = document.getElementById('sample');
-  var status = document.getElementById('form-status');
   var btn = document.getElementById('submit-btn');
+  var serverError = document.getElementById('form-status');
+  var sampleFields = {
+    sample: document.getElementById('ml-sample'),
+    sample_url: document.getElementById('ml-sample-url'),
+    sample_code: document.getElementById('ml-sample-code'),
+    sample_pack: document.getElementById('ml-sample-pack'),
+    sample_pack_url: document.getElementById('ml-sample-pack-url')
+  };
+
+  function syncSample(){
+    var chosen = samples[select.value];
+    if (!chosen) return;
+    sampleFields.sample.value = chosen.label;
+    sampleFields.sample_url.value = chosen.url;
+    sampleFields.sample_code.value = chosen.code;
+    sampleFields.sample_pack.value = chosen.pack;
+    sampleFields.sample_pack_url.value = chosen.packUrl;
+  }
 
   var querySample = new URLSearchParams(window.location.search).get('sample');
   if (querySample && samples[querySample]) {
     select.value = querySample;
   }
+  syncSample();
+  select.addEventListener('change', syncSample);
 
   Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function(button){
     button.addEventListener('click', function(){
       select.value = button.getAttribute('data-sample');
+      syncSample();
       document.getElementById('signup').scrollIntoView({behavior:'smooth'});
       setTimeout(function(){ document.getElementById('first-name').focus(); }, 400);
     });
   });
 
-  function show(message, type){
-    status.textContent = message;
-    status.className = 'status show ' + type;
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    if (!form.reportValidity()) return;
-    if (!document.getElementById('consent').checked) {
-      show('Please tick the consent box so we can email your sample.', 'err');
+  // Check the form before MailerLite's official script sends it.
+  btn.addEventListener('click', function(e){
+    if (!form.checkValidity()) {
+      e.preventDefault();
+      e.stopPropagation();
+      form.reportValidity();
+      if (!document.getElementById('consent').checked) {
+        serverError.textContent = 'Please tick the consent box so we can email your sample.';
+        serverError.style.display = 'block';
+      }
       return;
     }
-    var chosen = samples[select.value];
-    if (!chosen) { show('Please choose a sample.', 'err'); return; }
-    var data = new URLSearchParams();
-    data.set('fields[email]', form.email.value.trim());
-    data.set('fields[name]', form.name.value.trim());
-    data.set('fields[sample]', chosen.label);
-    data.set('fields[sample_url]', chosen.url);
-    data.set('fields[sample_code]', chosen.code);
-    data.set('fields[sample_pack]', chosen.pack);
-    data.set('fields[sample_pack_url]', chosen.packUrl);
-    data.set('fields[signup_source]', 'landing-page');
-    data.set('fields[consent_version]', '2026-12-17-v1');
-    data.set('fields[consent]', 'Yes - unticked box ticked by visitor on landing page');
-    data.set('ml-submit', '1');
-    data.set('anticsrf', 'true');
-    data.set('ajax', '1');
-    btn.disabled = true;
-    btn.textContent = 'Sending...';
-    show('Sending your request...', 'ok');
-    fetch('https://assets.mailerlite.com/jsonp/2872689/forms/207081962225010418/subscribe', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: data.toString()
-    }).then(function(res){ return res.json(); }).then(function(json){
-      if (json && json.success) {
-        form.reset();
-        btn.textContent = 'Sent';
-        show('Almost there. Check your inbox for a confirmation email from UK Pro Digital. Click the link in it and your sample will arrive. If it is not there in a few minutes, check your junk folder.', 'ok');
-      } else {
-        btn.disabled = false;
-        btn.textContent = 'Send my free sample';
-        show('That did not send. Please check your email address and try again, or email UKProdigital@gmail.com.', 'err');
-      }
-    }).catch(function(){
-      btn.disabled = false;
-      btn.textContent = 'Send my free sample';
-      show('That did not send. Please check your connection and try again, or email UKProdigital@gmail.com.', 'err');
-    });
+    serverError.textContent = '';
+    serverError.style.display = 'none';
+  }, true);
+
+  function mailerliteReady(){
+    return !!(window.ml_jQuery && window.ml_jQuery._data && window.ml_jQuery._data(btn, 'events'));
+  }
+
+  // Let Enter in a field submit through the same button.
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (mailerliteReady()) {
+      btn.click();
+    } else {
+      serverError.textContent = 'The form is still loading. Please try again in a moment.';
+      serverError.style.display = 'block';
+    }
   });
 })();
 </script>
