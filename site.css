@@ -312,6 +312,7 @@ figcaption {
 .make-item .tag { display: inline-block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass-dark); font-weight: 700; margin-bottom: 10px; }
 .make-item h3 { font-size: 23px; line-height: 1.18; margin-bottom: 8px; }
 .make-item p { font-size: 16px; color: #33312c; margin: 0; line-height: 1.55; }
+.make-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .make-note { margin: 24px 0 0; color: var(--muted); max-width: 720px; }
 .who-list { margin: 8px 0 16px; padding-left: 20px; color: #33312c; }
 .who-list li { margin-bottom: 6px; line-height: 1.55; }
