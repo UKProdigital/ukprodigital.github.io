@@ -1,2 +1,10 @@
 # ukprodigital.github.io
-UK Pro Digital website, privacy notice and free guides
+
+UK Pro Digital website, privacy notice, free guides, blog and 30-second pack videos.
+
+- Pages are plain static HTML and CSS, served by GitHub Pages from `main`.
+- `site.css` holds the shared design. `site.js` runs the mobile menu. `videos.js` runs the video gallery.
+- Fonts are in `fonts/` (Source Serif 4 and Source Sans 3, SIL Open Font Licence 1.1).
+- Stock photos are in `images/photos/`. Sources and licences are in `PHOTO-CREDITS.md`.
+- Pack videos and posters are in `videos/` and `images/video-posters/`.
+- The signup form on the home page posts to MailerLite form `DFFWtF`. Keep the form ID, field names and hidden fields if you edit it.
