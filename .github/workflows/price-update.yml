@@ -1,0 +1,21 @@
+name: Update pack prices
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply price updates
+        run: python3 .github/scripts/price_update.py
+      - name: Commit and push
+        run: |
+          git config user.name "UKProdigital"
+          git config user.email "UKProdigital@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update pack and licence prices to match Payhip and Gumroad"
+          git push origin HEAD:main
