@@ -294,6 +294,18 @@ figcaption {
 .billboard-band a { display: block; }
 .billboard-band img { display: block; width: 100%; height: auto; }
 
+/* ---------- Suggest a pack ---------- */
+.suggest-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 46px; align-items: start; }
+.suggest-list { list-style: none; margin: 0 0 20px; padding: 0; border-top: 1px solid var(--line-dark); }
+.suggest-list li { padding: 14px 0; border-bottom: 1px solid var(--line-dark); color: #e9e1d3; font-size: 17px; line-height: 1.55; }
+.suggest-list strong { color: var(--cream); font-weight: 600; }
+.suggest-card { background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-top: 3px solid var(--brass); padding: 28px; border-radius: 2px; }
+.section.navy .suggest-card h3 { font-size: clamp(23px, 2.4vw, 28px); line-height: 1.15; margin-bottom: 10px; color: var(--ink); }
+.section.navy .suggest-card p { color: #33312c; font-size: 16px; }
+.section.navy .suggest-card p a:not(.btn) { color: var(--navy); font-weight: 600; text-decoration: underline; text-decoration-color: var(--brass); text-underline-offset: 3px; }
+.suggest-card .btn { width: 100%; text-align: center; font-size: 16px; margin: 4px 0 12px; }
+.section.navy .suggest-card .fine { color: var(--muted); font-size: 13px; margin: 0; }
+
 /* ---------- Licensed table ---------- */
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); background: var(--paper); }
 .licence-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 620px; }
@@ -448,6 +460,7 @@ a.card:hover h2 a { color: var(--brass-dark); }
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
   .hero-grid, .split, .signup-grid { grid-template-columns: 1fr; gap: 38px; }
+  .suggest-grid { grid-template-columns: 1fr; gap: 28px; }
   .split.reverse .split-media { order: 0; }
   .hero-photo { max-width: 620px; }
   .split-media { max-width: 560px; }
@@ -498,7 +511,7 @@ a.card:hover h2 a { color: var(--brass-dark); }
   .pack-top { flex-direction: column; gap: 4px; }
   .price { padding-top: 0; font-size: 30px; display: flex; align-items: baseline; gap: 10px; }
   .price small { text-align: left; margin-top: 0; }
-  .form { padding: 22px 18px; }
+  .form, .suggest-card { padding: 22px 18px; }
   .scope-box { padding: 22px 20px; }
   .pack-facts { grid-template-columns: 1fr; }
   .sample-list { grid-template-columns: 1fr; }
