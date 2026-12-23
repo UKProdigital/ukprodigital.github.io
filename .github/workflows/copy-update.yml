@@ -1,0 +1,17 @@
+name: Temporary copy update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply copy update
+        run: python3 .github/scripts/copy_update.py
