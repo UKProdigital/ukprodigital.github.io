@@ -381,6 +381,8 @@ figcaption {
 .content li { margin-bottom: 7px; }
 .content .lede { font-size: 20px; color: #33312c; margin-bottom: 24px; }
 .content .kicker { margin-bottom: 14px; }
+.post-cover { margin: 0 0 30px; }
+.post-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .content .note { border: 1px solid var(--line); border-left: 3px solid var(--brass); background: var(--paper); padding: 16px 20px; font-size: 15px; line-height: 1.55; color: #33312c; margin: 26px 0; }
 .content .note p:last-child { margin-bottom: 0; }
 .content .note a { font-weight: 600; }
