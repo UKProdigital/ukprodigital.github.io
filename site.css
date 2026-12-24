@@ -316,6 +316,8 @@ figcaption {
 .make-note { margin: 24px 0 0; color: var(--muted); max-width: 720px; }
 .who-list { margin: 8px 0 16px; padding-left: 20px; color: #33312c; }
 .who-list li { margin-bottom: 6px; line-height: 1.55; }
+.send-list { margin: 0 0 14px; padding-left: 20px; color: #e9e1d3; }
+.send-list li { margin-bottom: 4px; line-height: 1.55; }
 .get-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; border-top: 1px solid var(--line); }
 .get-list li { padding: 18px 0 18px 26px; border-bottom: 1px solid var(--line); position: relative; color: #33312c; line-height: 1.55; }
 .get-list li::before { content: ""; position: absolute; left: 0; top: 27px; width: 12px; height: 2px; background: var(--brass); }
