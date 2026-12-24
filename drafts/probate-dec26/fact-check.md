@@ -21,6 +21,7 @@ All sources checked on 24 December 2026. GOV.UK and HMRC pages only.
 | M | Dealing with the estate: Settling debts and taxes | https://www.gov.uk/probate-estate/settling-debts-and-taxes |
 | N | HMRC manual TSEM6051: first duties of executors | https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem6051 |
 | O | Form R185 (Estate Income) | https://www.gov.uk/government/publications/trusts-and-estates-statement-of-income-from-estates-r185-estate-income |
+| P | Applying for probate: Fees | https://www.gov.uk/applying-for-probate/fees |
 
 ## Q1: Do I need probate if there is a will? (q1.html)
 
@@ -47,7 +48,9 @@ All sources checked on 24 December 2026. GOV.UK and HMRC pages only.
 | For cars, jewellery and paintings, work out what you would have got if you had sold them; search similar items on online marketplaces | F | 24 Dec 2026 |
 | HMRC can ask to see records up to 20 years after inheritance tax is paid | H | 24 Dec 2026 |
 | Include all assets in the estimate, including assets left to a spouse, civil partner or charity; no tax on those assets | F | 24 Dec 2026 |
-| Gifts of household goods in the 7 years before death may count; gifts of £250 or less are exempt; annual exemption applies | F | 24 Dec 2026 |
+| Gifts of household goods in the 7 years before death may count | F | 24 Dec 2026 |
+| A gift of £250 or less to one person in one tax year is exempt, as long as no other allowance is used for that person | F | 24 Dec 2026 |
+| Annual exemption of £3,000 for gifts | F | 24 Dec 2026 |
 | Financial penalty for inaccurate information | G | 24 Dec 2026 |
 | Estimate needed for probate even when no tax is due; excepted estate reports estimated value; otherwise full details on IHT400 before probate | F, G, C | 24 Dec 2026 |
 | You can hire a professional to help with some or all tasks | E | 24 Dec 2026 |
@@ -68,7 +71,7 @@ All sources checked on 24 December 2026. GOV.UK and HMRC pages only.
 | Distribute once debts and taxes are paid or the estate is sure it has enough; otherwise the executor may have to pay remaining debts and tax personally | L | 24 Dec 2026 |
 | Place a notice in The Gazette giving creditors 2 months to claim; do not distribute assets until the 2 months is up | M | 24 Dec 2026 |
 | Scotland and Northern Ireland have their own probate processes and account rules | G | 24 Dec 2026 |
-| "No legal duty to send regular progress updates" | Checked A, K, L, M: no such duty stated on those pages | 24 Dec 2026 |
+| The official guidance does not require regular progress updates | Checked A, K, L, M: no such requirement stated on those pages | 24 Dec 2026 |
 
 ## Q4: Can I do probate myself? (q4.html)
 
@@ -83,7 +86,9 @@ All sources checked on 24 December 2026. GOV.UK and HMRC pages only.
 | Post forms PA1P (with a will) and PA1A (without); paper takes longer; apply online if you can | C | 24 Dec 2026 |
 | Probate usually within 12 weeks; longer if more information is needed | C, D | 24 Dec 2026 |
 | Send copies of the grant to organisations holding the assets, for example the bank | D | 24 Dec 2026 |
-| A fee might apply; help with fees for low income or certain benefits | C | 24 Dec 2026 |
+| Application fee is £526 if the estate is worth more than £5,000; no fee if it is £5,000 or less | P | 24 Dec 2026 |
+| Extra copies of the grant cost £2 each when applying, or £16 each later | P | 24 Dec 2026 |
+| Help with fees is available for low income or certain benefits | C, P | 24 Dec 2026 |
 | Can hire a professional for some or all tasks | E | 24 Dec 2026 |
 | Scotland calls it confirmation; Northern Ireland has its own probate service | A, J | 24 Dec 2026 |
 
@@ -106,18 +111,13 @@ All sources checked on 24 December 2026. GOV.UK and HMRC pages only.
 
 ## Numbers left out
 
-- Probate application fee amount. The apply page says a fee might apply and help with fees exists, but gives no amount. Q4 tells the reader to check the current fee on GOV.UK.
-- The £5,000 small gifts rule. Not on the GOV.UK pages checked today, so left out. Only the £250 small gifts exemption and the annual exemption are stated (source F).
+- The £5,000 small gifts rule. Not on the GOV.UK pages checked today, so left out. Only the £250 small gifts exemption and the £3,000 annual exemption are stated (source F).
 
-## Live Payhip check, 24 December 2026 (via browser)
+## Updates after Challenger review, 24 December 2026
 
-| Product | ID | Status | Price shown |
-|---|---|---|---|
-| When Someone Dies Family Pack | nvFhc | Live | £19.00 |
-| Inheritance Tax on Pensions 2027: Executor Pack | OnhHc | Live | £19.00 |
-| When Someone Dies free five-page sample | QBGsi | Live | Free download |
-| Executor of Will Checklist UK: free five-page sample | sX13L | Live | Free download |
-| Bereavement Checklist UK: Branch Licence for Funeral Homes | oD8Fy | Live | £99.00 |
-| Executor Pack 2027, Firm Licence | ljqPO | Live | £99.00 |
-
-Note: ljqPO is titled "Firm Licence" on Payhip, not "business licence". It is not used on these five pages; all five link to the family packs only.
+- Probate fees added to Q4 and the fee rows above, confirmed by Jamie on GOV.UK, Applying for probate: Fees (source P).
+- Q4 first-person wording removed; the H1 and opening question stay as the target question.
+- Q2 gift wording now gives the £250 condition and £3,000 annual exemption (source F).
+- Q3 wording changed from "legal duty" to "not required by the official guidance".
+- Q3, Q4 and Q5 use the live product name "Inheritance Tax on Pensions 2027: Executor Pack".
+- Q1 and Q2 pack contents now list 5 Excel workbooks and editable Word versions (live nvFhc page).
