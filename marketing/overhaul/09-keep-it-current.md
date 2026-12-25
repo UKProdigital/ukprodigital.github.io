@@ -6,7 +6,7 @@ Status: settled. All eight rules in section 9 were approved by Buffy for Jamie o
 
 Prices approved by Buffy for Jamie on 25 December 2026: Update Light £19, Update Core £39, Update Licence £99, Update Partner £249. Each plan is one payment a year. No auto-renewal. Reminder 14 days before the end.
 
-Facts used in this file: the Accountancy AML Pack v2.0 change log supplied by Buffy on 25 December 2026 (Part 12, Sources, dates and changelog), the pack version dates and records confirmed from the pack files on 25 December 2026, and the official sources recorded on the live pack cards and in this folder. The other pack change logs are not stored in this repo. The worked example in section 4 uses the real Accountancy AML Pack v2.0 change log. Read section 4.3 before sending it. Pack wording defects found in the records are in `10-pack-wording-defects.md`.
+Facts used in this file: the Accountancy AML Pack v2.1 change log built on 25 December 2026 (Part 12, Sources, dates and changelog), the pack version dates and records confirmed from the pack files on 25 December 2026, and the official sources recorded on the live pack cards and in this folder. The other pack change logs are not stored in this repo. The worked example in section 4 uses the real Accountancy AML Pack v2.0 change log from 16 December 2026 as a historical example of a full update note; the current pack is v2.1, dated 25 December 2026, with sources still checked on 16 December 2026. Read section 4.3 before sending it. Pack wording defects found in the records are in `10-pack-wording-defects.md` and are closed in v2.1.
 
 ## At a glance
 
@@ -193,9 +193,9 @@ Every update note uses these sections, in this order.
 
 Keep a changed-version note to one page, with the source list allowed to run onto page 2. Keep a still-current note under 200 words. Use plain English, short sentences and the active voice. No em dashes. No overclaims. Do not call a change log a change log in a Subscription Rules Pack note. Name the sources appendix.
 
-### 4.2 Worked example: Accountancy AML Pack v2.0
+### 4.2 Worked example: Accountancy AML Pack v2.0 update note (historical example)
 
-This example uses the real Accountancy AML Pack v2.0 change log in Part 12 (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), supplied by Buffy on 25 December 2026. Version 2.0 is dated 16 December 2026. All sources were checked on 16 December 2026. The next review stated in the pack is 16 June 2027. It names only what the change log says. Read section 4.3 before using it.
+Current pack: Accountancy AML Pack v2.1, dated 25 December 2026, with all sources still checked on 16 December 2026 and next review 16 June 2027. This example shows how a full content update note is written. It uses the real Accountancy AML Pack v2.0 change log in Part 12 (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), built on 16 December 2026. Version 2.0 is dated 16 December 2026. All sources were checked on 16 December 2026. It names only what that change log says. Read section 4.3 before using it.
 
 ```text
 Subject: Accountancy AML Pack updated: version 2.0, pack version 16 December 2026
@@ -265,11 +265,11 @@ UK Pro Digital, Cardiff
 
 ### 4.3 Check before you send
 
-- The example comes from the real Accountancy AML Pack v2.0 change log in Part 12 (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), supplied by Buffy on 25 December 2026. Before a real note goes out, check the part names, version dates and item names against the current files. Do not add a claim that is not in the pack change log.
-- The Part 12 header prints £149 for one practice and £399 for the Firm Licence. Those are not the live prices. The live prices are £99 and £299 and are not changing. Do not copy the printed prices into a note or listing. See `10-pack-wording-defects.md`.
+- The example comes from the real Accountancy AML Pack v2.0 change log in Part 12 (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), built on 16 December 2026. The current pack is v2.1, dated 25 December 2026. Before a real note goes out, check the part names, version dates and item names against the current files. Do not add a claim that is not in the pack change log.
+- The Part 12 header now prints the live prices: £99 one practice and £299 firm licence, up to ten offices. The v2.0 header error (£149 and £399) was fixed in v2.1 on 25 December 2026. See `10-pack-wording-defects.md`.
 - Replace the first name and the download link. Do not add a person's name to the sign-off line until Jamie gives you the reviewer's name.
 - If the pack is the Subscription Rules Pack, do not mention a change log. Name `12_Sources-Appendix.pdf`.
-- If the pack is the Letting Agency Pack v2.0, do not quote its current wording about checks twice a year and free updates for 12 months. The defect is recorded in `10-pack-wording-defects.md`.
+- The Letting Agency Pack v2.1 licence is one-off and updates are not included. The old annual licence and free updates promise was removed in v2.1 on 25 December 2026. See `10-pack-wording-defects.md`. Do not repeat the old promise in any note.
 - Keep the note with the check record for six years.
 
 ## 5. The 14-day reminder and the no-auto-renew line
@@ -298,7 +298,7 @@ Hello [First name],
 Your Keep It Current plan for [Pack name] ends on [end date]. That is 14 days from today.
 
 What we checked this year:
-- [check date]: [note title, for example "still current, nothing changed" or "updated to version 2.0"].
+- [check date]: [note title, for example "still current, nothing changed" or "updated to version 2.1"].
 - [check date]: [note title].
 If you renew, your next check is due on [next check date].
 
@@ -440,9 +440,9 @@ These eight rules were approved by Buffy for Jamie on 25 December 2026. They are
 ## Sources used in this file
 
 - Approved prices, the Accuracy Promise and the Keep It Current plan design: `01-business-model.md`, `08-new-listings.md`, and Buffy's approvals of 25 December 2026.
-- Accountancy AML Pack v2.0 change log, Part 12, Sources, dates and changelog (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), supplied by Buffy on 25 December 2026: the facts, item names and dates in the worked example.
+- Accountancy AML Pack v2.0 change log (historical worked example) and v2.1 change-log row, Part 12, Sources, dates and changelog (`12-sources-and-changelog.pdf` and `12-sources-and-changelog.docx`), built 25 December 2026: the facts, item names and dates in the worked example and the current pack version.
 - Pack version dates, check records and record file names: Buffy's message of 25 December 2026, checked from the pack files, and the live pack cards.
-- Pack wording defects: Buffy's message of 25 December 2026 and the Accountancy AML Pack v2.0 Part 12 file. The exact quotes and file names are recorded in `10-pack-wording-defects.md`.
+- Pack wording defects: closed in v2.1 on 25 December 2026. The exact quotes, file names and fix evidence are recorded in `10-pack-wording-defects.md`.
 - Check routine, service times, record tabs, file naming and sign-off roles: `06-operations-scaling.md`.
 - Pack list, prices and licence editions: the live home page pack cards and licence table at 25 December 2026, and `pricing-model.csv`.
-- Accountancy AML Pack v2.0, Part 12, section 12.7 official links, all checked 16 December 2026: Money Laundering Regulations 2017, https://www.legislation.gov.uk/uksi/2017/692/contents; Companies House identity verification guidance, https://www.gov.uk/guidance/verifying-your-identity-for-companies-house; CCAB AML guidance for the accountancy sector 2026, https://ccab.org.uk/anti-money-laundering-and-counter-terrorist-financing-guidance-for-the-accountancy-sector-2026/.
+- Accountancy AML Pack v2.1, Part 12, section 12.7 official links, all checked 16 December 2026 and resolved again on 25 December 2026: Money Laundering Regulations 2017, https://www.legislation.gov.uk/uksi/2017/692/contents; Companies House identity verification guidance, https://www.gov.uk/guidance/verifying-your-identity-for-companies-house; CCAB AML guidance for the accountancy sector 2026, https://ccab.org.uk/anti-money-laundering-and-counter-terrorist-financing-guidance-for-the-accountancy-sector-2026/.

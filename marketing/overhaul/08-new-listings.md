@@ -23,22 +23,22 @@ All prices include VAT. Existing one-off packs and licence editions stay exactly
 
 ## Pack dates and records
 
-These are the real dates and records from the pack files, confirmed by Buffy for Jamie on 25 December 2026, and the Accountancy AML Pack v2.0 change log supplied on 25 December 2026. Use only these dates. Never show a check date that is not recorded in the files. Where a pack states its own next review date, that date wins. Where it states none, word our commitment as ours: "Next check due June 2027, set by UK Pro Digital".
+These are the real dates and records from the pack files, confirmed by Buffy for Jamie on 25 December 2026, and the Accountancy AML Pack v2.1 change log built on 25 December 2026. Use only these dates. Never show a check date that is not recorded in the files. Where a pack states its own next review date, that date wins. Where it states none, word our commitment as ours: "Next check due June 2027, set by UK Pro Digital".
 
 | Pack | Version and version date | Real check record | Next review | Record inside the pack |
 | --- | --- | --- | --- | --- |
-| Accountancy AML Pack (one practice and firm licence) | v2.0, 16 December 2026 | All sources checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 16 June 2027, the review date stated in the pack (Part 12). | 12-sources-and-changelog.pdf and 12-sources-and-changelog.docx (Part 12, Sources, dates and changelog) |
-| Letting Agency Pack (single and ten-branch) | v2.0, 16 December 2026 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | 14-Change-Log.pdf and 14-Change-Log.docx |
+| Accountancy AML Pack (one practice and firm licence) | v2.1, 25 December 2026 | All sources checked on 16 December 2026. Header price correction in v2.1; no legal facts changed. Final master audit and separate checker sign-off on 25 December 2026. | 16 June 2027, the review date stated in the pack (Part 12). | 12-sources-and-changelog.pdf and 12-sources-and-changelog.docx (Part 12, Sources, dates and changelog) |
+| Letting Agency Pack (single and ten-branch) | v2.1, 25 December 2026 | Facts checked on 16 December 2026. Price and wording correction in v2.1; no legal facts changed. Final master audit and separate checker sign-off on 25 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | 14-Change-Log.pdf and 14-Change-Log.docx |
 | Subscription Rules Pack | v1.0, 18 December 2026 | Files dated 18 December 2026. Law stated as at 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | 12_Sources-Appendix.pdf. There is no change log in this pack. Do not rebuild or re-upload it. |
 | AI Governance Pack | v3, 18 December 2026 | Files and PDF dated 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | Change log.docx |
 
-- Accountancy stamp: "Pack version 16 December 2026 · Next check due 16 June 2027".
-- Letting stamp: "Pack version 16 December 2026 · Next check due June 2027, set by UK Pro Digital".
+- Accountancy stamp: "Pack version 25 December 2026 · Next check due 16 June 2027".
+- Letting stamp: "Pack version 25 December 2026 · Next check due June 2027, set by UK Pro Digital".
 - Subscription stamp: "Pack version 18 December 2026 · Law stated as at 18 December 2026 · Next check due June 2027, set by UK Pro Digital".
 - AI stamp: "Pack version 18 December 2026 · Next check due June 2027, set by UK Pro Digital".
 - Do not describe a change log on the Subscription Rules Pack. Name the sources appendix instead.
-- Do not copy the prices printed in the Accountancy AML Pack Part 12 header (£149 and £399). The live prices are £99 and £299 and are not changing. See `10-pack-wording-defects.md`.
-- The Letting Agency Pack v2.0 files contain an annual licence and free updates promise that clashes with the one-off licence rule and Keep It Current. See `10-pack-wording-defects.md`. Do not repeat it in any listing.
+- The Accountancy AML Pack v2.1 header prints the live prices: £99 one practice and £299 firm licence, up to ten offices. Do not use any other price in a listing. See `10-pack-wording-defects.md`.
+- The Letting Agency Pack v2.1 licence is one-off. Updates are not included. The old annual licence and free updates promise was removed in v2.1. See `10-pack-wording-defects.md`. Do not repeat the old promise in any listing.
 - The named external reviewer is still open. Do not name anyone on the site or in the listings yet. Use "signed off by a named checker".
 
 ## The Accuracy Promise: use exactly
@@ -69,7 +69,7 @@ Wrong or out-of-date fact we missed? Tell us. We check it against the official s
 5. Replace `[Terms link]` with `https://payhip.com/UKProdigital/blog/news/terms-of-sale`.
 6. Add the Terms clauses in section 8 to the Terms of sale before any new listing goes live.
 7. Keep the existing line honest: every pack is still a one-off download. Keep It Current is a separate yearly service. Do not say "updates included" on any current pack listing.
-8. Use only the pack dates in "Pack dates and records". Accountancy shows "Pack version 16 December 2026 · Next check due 16 June 2027". Where a pack states no next review date, show "Next check due June 2027, set by UK Pro Digital". Never show a check date that is not recorded in the pack files.
+8. Use only the pack dates in "Pack dates and records". Accountancy shows "Pack version 25 December 2026 · Next check due 16 June 2027". Letting shows "Pack version 25 December 2026 · Next check due June 2027, set by UK Pro Digital". Where a pack states no next review date, show "Next check due June 2027, set by UK Pro Digital". Never show a check date that is not recorded in the pack files.
 9. Do not name a reviewer on any listing. The line is "signed off by a named checker" until Jamie gives a name.
 
 ## 1. Keep It Current (four plans)

@@ -195,7 +195,7 @@ Never imply a body endorses the pack. Say "for members of" or "prepared for [par
 >
 > Companies House identity verification has been mandatory since 18 November 2025 and the 12-month transition for existing directors ended on 17 November 2026. For a practice, the new question is how you record who verified, when, and what you checked before filing.
 >
-> I'm Jamie at UK Pro Digital in Cardiff. Our Accountancy AML Pack covers the practice risk assessment, client due diligence, the six registers and the review records in 12 parts and 81 pages. It is £99 once. Version 2.0 is dated 16 December 2026, with all sources checked that day against the official sources listed in the pack.
+> I'm Jamie at UK Pro Digital in Cardiff. Our Accountancy AML Pack covers the practice risk assessment, client due diligence, the six registers and the review records in 12 parts and 81 pages. It is £99 once. Version 2.1 is dated 25 December 2026, with all sources checked on 16 December 2026 against the official sources listed in the pack.
 >
 > If it is useful, I can send the source list and a sample page.
 >
@@ -209,7 +209,7 @@ Never imply a body endorses the pack. Say "for members of" or "prepared for [par
 >
 > The first document HMRC reads is the practice's own risk assessment. A template with the name typed at the top tends to get noticed.
 >
-> Our pack includes a worked risk assessment, the client checks and a change log so you can show what was reviewed in version 2.0.
+> Our pack includes a worked risk assessment, the client checks and a change log so you can show what was reviewed in version 2.1.
 >
 > Free guide: https://ukprodigital.github.io/guides/aml-policy-letting-agents.html (letting version, useful for client work).
 >

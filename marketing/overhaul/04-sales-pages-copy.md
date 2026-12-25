@@ -205,8 +205,8 @@ This pack is general guidance, not legal, tax or financial advice. It does not m
 ### Letting Agency Pack: One Branch (£99)
 
 - Meta title: `Letting Agency Pack, one branch, England | UK Pro Digital` (55 characters)
-- Meta description: `15 parts, 128 pages, 15 Word files and 3 workbooks for an England letting agency branch. Pack version 16 December 2026. £99 once, VAT included.` (143 characters)
-- Top block: "Pack version 2.0, dated 16 December 2026 (re-audited 18 December 2026). Next check due June 2027, set by UK Pro Digital. England only. Written in Cardiff, signed off by a named checker."
+- Meta description: `15 parts, 128 pages, 15 Word files and 3 workbooks for an England letting agency branch. Pack version 25 December 2026. £99 once, VAT included.` (143 characters)
+- Top block: "Pack version 2.1, dated 25 December 2026. Facts checked 16 December 2026; price and wording correction, no legal facts changed. Final master audit and separate checker sign-off 25 December 2026. Next check due June 2027, set by UK Pro Digital. England only. Written in Cardiff, signed off by a named checker."
 - Problem: "The Renters' Rights Act and the PRS Database add steps, letters and records to every branch. One missed date costs more than this pack."
 - Proof: "15 parts, 128 pages, 15 editable Word files and 3 Excel workbooks, including a register tracker and a property compliance record. Client letters, a chase-up sequence, a staff briefing and an agency compliance manual."
 - Objection line: "A free checklist covers one rule. This pack covers the branch file: who does what, the letters, the registers and the calendar to December 2027."
@@ -215,8 +215,8 @@ This pack is general guidance, not legal, tax or financial advice. It does not m
 ### Accountancy AML Pack: One Practice (£99)
 
 - Meta title: `Accountancy AML Pack, one practice | UK Pro Digital` (50 characters)
-- Meta description: `12 parts, 81 pages, 6 Excel registers and 5 Word templates: risk assessment, client checks, monitoring and records. Pack version 16 December 2026. £99.` (151 characters)
-- Top block: "Pack version 2.0, dated 16 December 2026, with all sources checked 16 December 2026 and re-audited 18 December 2026. Next check due 16 June 2027. Written in Cardiff, signed off by a named checker."
+- Meta description: `12 parts, 81 pages, 6 Excel registers and 5 Word templates: risk assessment, client checks, monitoring and records. Pack version 25 December 2026. £99.` (151 characters)
+- Top block: "Pack version 2.1, dated 25 December 2026, with all sources checked 16 December 2026 and header prices corrected to £99 one practice and £299 firm licence. Final master audit and separate checker sign-off 25 December 2026. Next check due 16 June 2027. Written in Cardiff, signed off by a named checker."
 - Problem: "HMRC or your professional body can ask for the file at any time. A policy alone is not the file."
 - Proof: "12 parts, 81 pages, 6 Excel registers and 5 editable Word templates, including the practice risk assessment, client due diligence, ongoing monitoring and a sources and change log."
 - Objection line: "Free templates give you a policy. This pack gives you the registers, the letters and the review records around it."

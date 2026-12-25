@@ -24,8 +24,8 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 | [06-operations-scaling.md](06-operations-scaling.md) | Provenance template, check routine, change triage, SLAs, custom delivery, tools, Terms checklist | Run the trust layer without it taking over |
 | [07-90-day-plan.md](07-90-day-plan.md) | One-page business plan, three realistic scenarios, 90-day plan by phase, KPI dashboard, risks | Run the next 90 days |
 | [08-new-listings.md](08-new-listings.md) | Final Payhip and Gumroad copy for Keep It Current, Tailored Edition and Pack Check, with licence, refund and Terms of sale text | Create the new listings after Jamie confirms |
-| [09-keep-it-current.md](09-keep-it-current.md) | How Keep It Current works for subscribers: packs by tier, two six-month checks a year, update note with the real Accountancy AML Pack v2.0 worked example, 14-day reminder, mid-year changes, check-cycle process, limits, eight settled rules | Use it to fulfil Keep It Current |
-| [10-pack-wording-defects.md](10-pack-wording-defects.md) | Wording inside pack files that clashes with the one-off licence rule or Keep It Current, with the exact quote and file names | Record only. Do not rebuild or re-upload. Give to Jamie |
+| [09-keep-it-current.md](09-keep-it-current.md) | How Keep It Current works for subscribers: packs by tier, two six-month checks a year, update note with a real Accountancy AML Pack worked example, 14-day reminder, mid-year changes, check-cycle process, limits, eight settled rules | Use it to fulfil Keep It Current |
+| [10-pack-wording-defects.md](10-pack-wording-defects.md) | Wording inside pack files that clashed with the one-off licence rule or the live prices, with the exact quote and file names | Closed in v2.1 on 25 December 2026. Defects found, fixed and signed off |
 | [pricing-model.csv](pricing-model.csv) | Every offer, licence, price, billing and status | Spreadsheet import |
 | [90-day-plan.csv](90-day-plan.csv) | 42 tasks with owner, impact, effort, priority score, metric, dependency | Project tracking |
 
@@ -69,6 +69,17 @@ Fourth pass, from the Accountancy AML Pack v2.0 change log:
 - `08-new-listings.md`, `04-sales-pages-copy.md`, `05-marketing-distribution.md` and `01-business-model.md` carry the same dates and record wording. The two Accountancy outreach lines in `05-marketing-distribution.md` now name version 2.0 and 16 December 2026, not 30 June 2026.
 - No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
 - The four corrected cards were checked on the live site at 390px after the build: no sideways scroll (375px document width, no overflow), and all four stamps and all four beyond-the-file blocks fit on the phone. Accountancy shows "Pack version 16 December 2026 · Next check due 16 June 2027". Letting, Subscription Rules and AI show "Next check due June 2027, set by UK Pro Digital". Screenshots were saved outside the repo at `shots/cbe3014-*.png`.
+
+## v2.1 pack corrections, 25 December 2026
+
+Jamie approved corrections to both packs and both editions. Built and audited on 25 December 2026:
+
+- Letting Agency Pack v2.1 (One Branch and Ten-Branches): annual licence and free updates wording removed throughout the PDFs, Word files, Excel headers, licences, READMEs and complete pack. One-off licence wording now says "Updates are not included." and "This licence covers version 2.1 only." Prices stay £99 and £299. Folders, zips and licence files were renamed to 99 and 299. A v2.1 change-log block was added to Part 14 PDF and Word and the complete pack. Facts remain checked on 16 December 2026; next check due June 2027, set by UK Pro Digital.
+- Accountancy AML Pack v2.1 (One Practice and Firm Licence): stale £149/£399 header and footer line replaced across all 12 parts, the complete pack, sample and licences with "Version 2.1 · All sources checked 16 December 2026 · £99 one practice · £299 firm licence, up to ten offices". Part 12 has a new v2.1 change-log row; policy template version cells updated. Licence names kept; licence files and zips renamed to 99 and 299. Sources remain checked on 16 December 2026; next check due 16 June 2027.
+- Site cards, `01-business-model.md`, `04-sales-pages-copy.md`, `05-marketing-distribution.md`, `08-new-listings.md`, `09-keep-it-current.md` and `10-pack-wording-defects.md` were updated to v2.1, 25 December 2026. The Accountancy card shows "Pack version 25 December 2026 · Next check due 16 June 2027". The Letting card shows "Pack version 25 December 2026 · Next check due June 2027, set by UK Pro Digital".
+- Three test rounds completed; final master audit and separate checker sign-off on 25 December 2026 (PASS). Record: `plans/audit-records/2026-12-25-v2.1-pack-corrections.md`.
+- The two updated home-page cards were rendered at 390px after the copy edit: no horizontal overflow, document width 375px, both cards 339px wide.
+- Rebuilt zips are in `output/`. Payhip and Gumroad live files were not replaced because sign-in is needed. No live prices, MailerLite or social accounts were changed.
 
 ## Ground rules used in this folder
 
