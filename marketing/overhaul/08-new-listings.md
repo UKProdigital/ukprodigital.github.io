@@ -2,7 +2,7 @@
 
 Prepared for Jamie Fitton. Updated 25 December 2026.
 
-Status: final copy, approved prices, ready to paste. Prices and the Accuracy Promise were approved by Buffy for Jamie on 25 December 2026.
+Status: final copy, approved prices, ready to paste. Prices and the Accuracy Promise were approved by Buffy for Jamie on 25 December 2026. Pack dates and records were corrected from the pack files on 25 December 2026.
 
 Nothing in this file is live. Do not create the products or change any live Payhip or Gumroad listing until Jamie says go. Do not change existing one-off pack prices or licence editions.
 
@@ -20,6 +20,21 @@ Nothing in this file is live. Do not create the products or change any live Payh
 | Pack Check | One completed pack | £79 | One payment |
 
 All prices include VAT. Existing one-off packs and licence editions stay exactly as they are.
+
+## Pack dates and records
+
+These are the real dates and records from the pack files, confirmed by Buffy for Jamie on 25 December 2026. Use only these dates. Never show a check date that is not recorded in the files. The next check is due on 18 June 2027.
+
+| Pack | Version | Real check record | Record inside the pack |
+| --- | --- | --- | --- |
+| Accountancy AML Pack (one practice and firm licence) | v2.0 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 12-sources-and-changelog.pdf and 12-sources-and-changelog.docx |
+| Letting Agency Pack (single and ten-branch) | v2.0 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 14-Change-Log.pdf and 14-Change-Log.docx |
+| Subscription Rules Pack | v1.0 | Files dated 18 December 2026. Law stated as at 18 December 2026. | 12_Sources-Appendix.pdf. There is no change log in this pack. Do not rebuild or re-upload it. |
+| AI Governance Pack | v3 | Files and PDF dated 18 December 2026. | Change log.docx |
+
+- The site stamp reads: "Pack version 18 December 2026 · Next check due 18 June 2027". The Subscription Rules stamp also says "Law stated as at 18 December 2026".
+- Do not describe a change log on the Subscription Rules Pack. Name the sources appendix instead.
+- The named external reviewer is still open. Do not name anyone on the site or in the listings yet. Use "signed off by a named checker".
 
 ## The Accuracy Promise: use exactly
 
@@ -49,6 +64,8 @@ Wrong or out-of-date fact we missed? Tell us. We check it against the official s
 5. Replace `[Terms link]` with `https://payhip.com/UKProdigital/blog/news/terms-of-sale`.
 6. Add the Terms clauses in section 8 to the Terms of sale before any new listing goes live.
 7. Keep the existing line honest: every pack is still a one-off download. Keep It Current is a separate yearly service. Do not say "updates included" on any current pack listing.
+8. Use only the pack dates in "Pack dates and records". The site stamp reads "Pack version 18 December 2026 · Next check due 18 June 2027". Never show a check date that is not recorded in the pack files.
+9. Do not name a reviewer on any listing. The line is "signed off by a named checker" until Jamie gives a name.
 
 ## 1. Keep It Current (four plans)
 
@@ -64,7 +81,7 @@ Wrong or out-of-date fact we missed? Tell us. We check it against the official s
 ### 1.2 Payhip full description (paste into all four Keep It Current listings)
 
 ```text
-Your pack was checked on the day you bought it. Rules move. Keep It Current gives you two dated re-checks a year and updated files when a rule or an official source changes.
+Your pack shows its version date and next check date. Rules move. Keep It Current gives you two dated re-checks a year and updated files when a rule or an official source changes.
 
 What you get depends on your plan:
 - Update Light, £19 a year: one pack priced £19 to £29. Two scheduled re-checks a year, a dated update note even when nothing changed, and updated files if a rule or an official page changes.
@@ -75,7 +92,7 @@ What you get depends on your plan:
 How the year works
 The price is one payment for one year, VAT included. It does not auto-renew. We do not keep your card on file. We email you a reminder 14 days before the year ends. You choose whether to buy another year.
 
-We confirm your first check date when you join. The pack shows the date checked and the next check date.
+We confirm your first check date when you join. The pack shows its version date and the next check date.
 
 When a rule changes
 We triage the change within 5 working days. If your pack is affected, we update it, run the separate checker and email you the new files within 20 working days of the official publication. If the change needs a new edition, you get the new edition free for the rest of your year. If we miss the 20 working day target, you get 50% off your next year.
@@ -126,13 +143,13 @@ Gumroad full description (paste into each listing, with the matching plan line a
 ```text
 [Plan line]
 
-Your pack was checked on the day you bought it. Rules move. Keep It Current gives you two dated re-checks a year and updated files when a rule or an official source changes.
+Your pack shows its version date and next check date. Rules move. Keep It Current gives you two dated re-checks a year and updated files when a rule or an official source changes.
 
 What you get
 - Two scheduled re-checks a year, six months apart, on the pack you choose.
 - A dated update note after every check, even when nothing changed.
 - Updated files if a rule or an official source changes. Your old version stays in your download history.
-- An updated check date and change log entry on the pack.
+- An updated version date, plus a new change log entry where the pack has one.
 - Update Core, Update Licence and Update Partner add an alert within 10 working days when a named official source changes and your pack is affected.
 - Update Licence adds a change note you can forward to branches or client businesses, for up to 5 named users in one business.
 - Update Partner adds a monthly check of your named sources and a named contact, for up to 3 Tailored or partner editions.
@@ -140,7 +157,7 @@ What you get
 How the year works
 One payment a year, VAT included. No auto-renewal. No card kept on file. We email you a reminder 14 days before the year ends. You choose whether to buy another year.
 
-We confirm your first check date when you join. The pack shows the date checked and the next check date.
+We confirm your first check date when you join. The pack shows its version date and the next check date.
 
 When a rule changes
 We triage the change within 5 working days. If your pack is affected, we update it, run the separate checker and email you the new files within 20 working days of the official publication. If the change needs a new edition, you get the new edition free for the rest of your year. If we miss the 20 working day target, you get 50% off your next year.
@@ -204,7 +221,7 @@ How it works
 2. We email you a short intake form and a written scope note.
 3. Return the intake form with your business name, details and the one sector wording change you need.
 4. We confirm the scope, fee and date in writing before work starts.
-5. We build the pack, the separate checker checks it and Jamie signs it off.
+5. We build the pack, the separate checker checks it and signs it off.
 6. We email your files within 10 working days of receiving the form. You get one revision round.
 
 What it is not
@@ -250,7 +267,7 @@ What you get
 - Delivery within 10 working days of receiving your completed intake form.
 
 How it works
-Pay, then we email a short intake form and a written scope note. Return the form with your details and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and Jamie signs it off. We email your files within 10 working days of receiving the form.
+Pay, then we email a short intake form and a written scope note. Return the form with your details and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and signs it off. We email your files within 10 working days of receiving the form.
 
 What it is not
 Not legal, tax or financial advice. No calls, coaching or ongoing consultancy inside the fee. No new documents outside the standard pack unless we quote separately. General guidance, not a promise that your business is compliant, certified or approved.
@@ -313,7 +330,7 @@ How it works
 2. We email you a short intake form and a written scope note.
 3. Return the intake form with your business name, the list of sites and the one sector wording change you need.
 4. We confirm the scope, fee and date in writing before work starts.
-5. We build the pack, the separate checker checks it and Jamie signs it off.
+5. We build the pack, the separate checker checks it and signs it off.
 6. We email your files within 15 working days of receiving the form. You get one revision round.
 
 What it is not
@@ -360,7 +377,7 @@ What you get
 - Delivery within 15 working days of receiving your completed intake form.
 
 How it works
-Pay, then we email a short intake form and a written scope note. Return the form with your business name, the list of sites and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and Jamie signs it off. We email your files within 15 working days of receiving the form.
+Pay, then we email a short intake form and a written scope note. Return the form with your business name, the list of sites and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and signs it off. We email your files within 15 working days of receiving the form.
 
 What it is not
 Not legal, tax or financial advice. No calls, coaching or ongoing consultancy inside the fee. No new documents outside the standard pack unless we quote separately. General guidance, not a promise that your business is compliant, certified or approved.
@@ -425,7 +442,7 @@ How it works
 2. We email you a short intake form and a written scope note.
 3. Return the intake form with your business name, the list of sites, your logo file, your file naming rule and the one sector wording change you need.
 4. We confirm the scope, fee and date in writing before work starts.
-5. We build the pack, the separate checker checks it and Jamie signs it off.
+5. We build the pack, the separate checker checks it and signs it off.
 6. We email your files within 15 working days of receiving the form. You get one revision round.
 
 What it is not
@@ -474,7 +491,7 @@ What you get
 - Delivery within 15 working days of receiving your completed intake form.
 
 How it works
-Pay, then we email a short intake form and a written scope note. Return the form with your business name, the list of sites, your logo file, your file naming rule and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and Jamie signs it off. We email your files within 15 working days of receiving the form.
+Pay, then we email a short intake form and a written scope note. Return the form with your business name, the list of sites, your logo file, your file naming rule and the one sector wording change you need. We confirm the scope, fee and date in writing before work starts. We build the pack, the separate checker checks it and signs it off. We email your files within 15 working days of receiving the form.
 
 What it is not
 Not legal, tax or financial advice. No calls, coaching or ongoing consultancy inside the fee. No new documents outside the standard pack unless we quote separately. General guidance, not a promise that your business is compliant, certified or approved.
@@ -542,7 +559,7 @@ We use the dated checklist and the official sources named in the matching pack. 
 If you need a different pack, tell us which one.
 
 What it is not
-- Document checking only. Not legal, tax or financial advice.
+- Written document checking only. Not legal or tax advice. It does not make a pack compliant.
 - It does not rewrite your documents or draft new ones.
 - No calls.
 - One pack and one written gap list.
@@ -586,7 +603,7 @@ What to send
 One completed pack, policy or set of answers, by email, as a PDF or Word file, with the name of the UK Pro Digital pack it is based on. If your pack is not one of ours, email us first. We will say whether we can check it against the matching checklist.
 
 What it is not
-Document checking only. Not legal, tax or financial advice. We do not rewrite or draft your documents. No calls. One pack and one written gap list. It does not promise compliance, certification or a result.
+Written document checking only. Not legal or tax advice. It does not make a pack compliant. We do not rewrite or draft your documents. No calls. One pack and one written gap list. It does not promise compliance, certification or a result.
 
 Price and use
 £79 once, VAT included. The gap list is for the business that owns the pack. You can share it inside that business. Do not publish or resell it.
@@ -601,6 +618,25 @@ It covers facts against the official sources named in the pack. It does not cove
 Refunds and cancellation
 You can cancel for a full refund any time before you send your file. When you send your file, you ask us to start work straight away and agree that the 14-day right to cancel ends when work starts. If we do not send the gap list within 3 working days, or a finding is wrong against the official source and we cannot correct it, we refund the £79 in full. Your statutory rights are unaffected. Full terms: [Terms link].
 ```
+
+### 5.3 Pack Check FAQ copy
+
+Use these questions and answers on the Pack Check page or in the site FAQ once the listing is live.
+
+**What is Pack Check?**
+Pack Check is a written review of one completed pack or policy against the dated checklist and the official sources in the matching UK Pro Digital pack. We send a 2 to 4 page gap list within 3 working days.
+
+**Is Pack Check legal, tax or financial advice?**
+No. Pack Check is written document checking only, not legal or tax advice. It does not make a pack compliant. It shows what is missing, what contradicts the official source and what to fix first.
+
+**Do you rewrite my pack or call me?**
+No. You get a written gap list. No calls. We do not rewrite or draft your documents.
+
+**What if a finding is wrong?**
+Tell us. We check it against the official source. If we are wrong, we correct the gap list. If we cannot correct it, we refund the £79 in full.
+
+**What do I send?**
+One completed pack, policy or set of answers as a PDF or Word file, with the name of the UK Pro Digital pack it is based on. If it is not based on one of our packs, email UKProdigital@gmail.com first.
 
 ## 6. Licence lines at a glance
 
@@ -667,7 +703,7 @@ Tailored Edition
 
 ```text
 Pack Check
-1. What it is. Pack Check is a written review of one completed pack or policy against the dated checklist and the official sources named in the matching UK Pro Digital pack. It is document checking only, not legal, tax or financial advice, and it does not promise compliance, certification or a result.
+1. What it is. Pack Check is a written review of one completed pack or policy against the dated checklist and the official sources named in the matching UK Pro Digital pack. It is written document checking only, not legal or tax advice. It does not make a pack compliant, certified or approved.
 2. What you send. One completed pack, policy or set of answers, by email, with the name of the UK Pro Digital pack it is based on. If it is not based on one of our packs, ask us first. We will say whether we can check it.
 3. What you get. One written gap list of 2 to 4 pages, sent by email within 3 working days of receiving your file. It says what is missing, what contradicts the current official source and what to fix first. No calls. We do not rewrite your documents. If a finding is wrong against the official source, tell us and we will correct the gap list.
 4. Price. £79, VAT included. One payment.
@@ -678,8 +714,14 @@ Pack Check
 
 ## 9. Before creating the products
 
-- [ ] Jamie confirms Pack Check is document checking only, not legal advice.
-- [ ] Jamie confirms each priority pack's checked date (shown on the site as 25 December 2026) and that each pack file contains a change log.
+Confirmed by Buffy for Jamie on 25 December 2026:
+
+- [x] Pack Check scope: written document checking only, not legal or tax advice, and it does not make a pack compliant. Terms and FAQ copy are in section 8.4 and section 5.3.
+- [x] Pack dates and records checked against the pack files (see "Pack dates and records" above).
+- [ ] Named external reviewer: still open. Do not name anyone on the site or in the listings yet. Use "signed off by a named checker".
+
+Still to do before the listings go live:
+
 - [ ] Terms of sale updated on Payhip with the clauses in section 8.
 - [ ] Keep It Current listings created with one-off yearly payment, no recurring billing, no card kept on file.
 - [ ] Tailored Edition and Pack Check listings created on Payhip.

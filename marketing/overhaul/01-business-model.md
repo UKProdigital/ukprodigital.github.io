@@ -36,7 +36,7 @@ The file is still the product. The confidence layer is what makes it worth £99 
 | 3. Core pack | Subscription Rules Pack £49, Shift Manager Kit £49, AI Governance Pack £99, Accountancy AML Pack £99, Letting Agency Pack £99 | £49 to £99 | The main confidence purchase | Live |
 | 4. Licence edition | Consultant, Branch, Ten-Branch, Firm and multi-site licences | £99 to £299 | Use across branches, offices or client businesses | Live |
 | 5. Tailored Edition | Pre-filled, sector-worded, branded pack | From £249 (one business), from £449 (multi-site or multi-pack) | Fit one business without extra work | New. Needs Jamie approval and a Payhip listing |
-| 6. Pack Check | Written gap list on one completed pack | £79 | Catch mistakes before an inspection or a client sees the file | New. Needs Jamie approval and Terms check |
+| 6. Pack Check | Written gap list on one completed pack | £79 | Catch mistakes before an inspection or a client sees the file | Approved by Buffy on 25 December 2026. Terms and FAQ copy in 08 |
 | 7. Keep It Current | Two dated re-checks a year, updated files, change alerts | £19, £39, £99 or £249 a year | The files stay current as rules move | New. Needs Jamie approval, a Payhip product and a Terms note |
 | 8. Partner | White-label or co-branded editions for associations, networks and advisers | From £499 a year or a per-branch deal | Reach 10 to 100 businesses through one buyer | New. Needs a rate card and a simple partner agreement |
 
@@ -89,7 +89,7 @@ Efficiency rules:
 
 ### Pack Check pricing
 
-A Pack Check is a written review of a buyer's completed policy against the dated checklist in the matching UK Pro Digital pack. The buyer gets a 2 to 4 page gap list within 3 working days: what is missing, what contradicts the current official source, and what to fix first. It is document checking, not legal advice. It does not promise compliance.
+A Pack Check is a written review of a buyer's completed policy against the dated checklist in the matching UK Pro Digital pack. The buyer gets a 2 to 4 page gap list within 3 working days: what is missing, what contradicts the current official source, and what to fix first. It is written document checking only, not legal or tax advice. It does not make a pack compliant.
 
 ## The Accuracy Promise
 
@@ -202,12 +202,16 @@ Approved by Buffy for Jamie on 25 December 2026:
 3. Tailored Edition from £249, £449 and £699. Pack Check at £79.
 4. Existing one-off pack prices and licence editions stay exactly as they are.
 
+Confirmed by Buffy on 25 December 2026:
+
+5. Pack Check is written document checking only, not legal or tax advice, and it does not make a pack compliant. The Terms and FAQ copy is in `08-new-listings.md`.
+6. Pack dates and records, checked against the pack files: Accountancy AML Pack v2.0 and Letting Agency Pack v2.0 were built and checked on 16 December 2026 and re-audited in the live pack audit on 18 December 2026. Subscription Rules Pack v1.0 files are dated 18 December 2026, with the law stated as at 18 December 2026. AI Governance Pack v3 files and PDF are dated 18 December 2026. Cards show "Pack version 18 December 2026 · Next check due 18 June 2027".
+7. Change logs exist in the AI Governance Pack (`Change log.docx`), Letting Agency Pack (`14-Change-Log.pdf` and `.docx`) and Accountancy AML Pack (`12-sources-and-changelog.pdf` and `.docx`). Subscription Rules Pack has no change log and includes `12_Sources-Appendix.pdf`. Do not add a change log or rebuild that pack.
+
 Still open:
 
-5. Confirm that Pack Check is document checking only, not legal advice. Add to the Terms of sale and the site FAQ: "Pack Check is a document review against a published checklist, not legal advice."
-6. Confirm the first packs for Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
-7. Approve a named human reviewer. Recommendation: pay a real accountant or solicitor per pack review, or agree a revenue share, and name them on the pack. Do not invent a reviewer. Until then, the pack states the truth: written by Jamie Fitton, checked by a separate checker in Cardiff.
-8. Confirm that each priority pack file contains a change log and carries a checked date of 25 December 2026, the date now shown on the site. If a pack's real checked date is different, change it on the site and in the matching listing.
+8. Confirm the first packs for Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
+9. Approve a named external reviewer. Do not name anyone on the site or in the listings yet. Site cards and new listings say "signed off by a named checker" until Jamie gives a name.
 
 ## Sources used in this file
 

@@ -39,12 +39,20 @@ First pass:
 
 Second pass:
 
-- Checked/dated stamp and the short Accuracy Promise line added to the four priority pack cards on the home page: Subscription Rules Pack, Letting Agency Pack, Accountancy AML Pack and AI Governance Pack.
-- "What you get beyond the file" block added to each of those four cards: check record and date, sources named, change log, and the named person who signs each pack off.
+- Version stamp and the short Accuracy Promise line added to the four priority pack cards on the home page: Subscription Rules Pack, Letting Agency Pack, Accountancy AML Pack and AI Governance Pack.
+- "What you get beyond the file" block added to each of those four cards: check record and date, sources named, the change log or sources appendix, and the sign-off line.
 - New `08-new-listings.md` with the final Payhip and Gumroad copy and Terms of sale text for Keep It Current, Tailored Edition and Pack Check.
 - `01-business-model.md` updated to record what Buffy approved for Jamie and what is still open.
 - Home page and the two new guides checked at 390px: no sideways scroll. The four new stamps, promise boxes and beyond-the-file blocks fit on a phone, the guide tables fit, and the menu opens and closes.
 - No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
+
+Third pass, from the real pack files:
+
+- Pack dates corrected on the four priority cards: "Pack version 18 December 2026 · Next check due 18 June 2027". Subscription Rules also shows "Law stated as at 18 December 2026".
+- Accountancy AML Pack v2.0 and Letting Agency Pack v2.0: files built and checked 16 December 2026, re-audited in the live pack audit on 18 December 2026. AI Governance Pack v3: files and PDF dated 18 December 2026. Subscription Rules Pack v1.0: files dated 18 December 2026.
+- Subscription Rules now names the sources appendix (`12_Sources-Appendix.pdf`) instead of a change log. AI Governance (`Change log.docx`), Letting Agency (`14-Change-Log.pdf` and `.docx`) and Accountancy AML (`12-sources-and-changelog.pdf` and `.docx`) name their change log files.
+- Sign-off line now reads "signed off by a named checker". No reviewer is named until Jamie gives a name.
+- `08-new-listings.md` and `04-sales-pages-copy.md` carry the same dates and record wording. Pack Check scope sentence added to its Terms and FAQ copy in `08-new-listings.md`.
 
 ## Ground rules used in this folder
 

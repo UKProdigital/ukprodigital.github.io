@@ -43,7 +43,7 @@ On the site, the home page pack cards keep their current format. The rewrite abo
 
 - Headline: "Your client asks how you use AI. Hand them a policy that was checked, dated and signed off."
 - Alternative: "An AI policy is easy to copy. A checked one with a date and a name on it is not."
-- Alternative: "The AI Governance Pack for UK small businesses. 20 Word documents, 4 workbooks, checked 25 December 2026."
+- Alternative: "The AI Governance Pack for UK small businesses. 20 Word documents, 4 workbooks, pack version 18 December 2026."
 - Lede: "Clients, insurers and tender panels want to see how your business uses AI. This pack gives you the policy, the tool register, the risk register, the incident procedure and the training record. Every document states when it was checked and which official source it rests on."
 
 ### Letting Agency Pack
@@ -81,17 +81,17 @@ Use this on a dedicated page or as the Payhip description. It is written to be p
 ### Meta
 
 - Title: `AI Governance Pack for UK small businesses | UK Pro Digital` (56 characters)
-- Description: `20 editable Word documents and 4 Excel workbooks: AI policy, tool register, risk register and incident procedure. Checked 25 December 2026. £99 once.` (152 characters)
+- Description: `20 editable Word documents and 4 Excel workbooks: AI policy, tool register, risk register and incident procedure. Pack version 18 December 2026. £99 once.` (154 characters)
 
 ### Page copy
 
-**Checked 25 December 2026. Written in Cardiff. Signed off by a separate checker.**
+**Pack version 18 December 2026. Written in Cardiff. Signed off by a named checker.**
 
 # Your client asks how you use AI. Hand them a policy that was checked, dated and signed off.
 
 UK Pro Digital turns UK rules into plain-English documents businesses can use the same day. Every pack is written and checked in Cardiff by Jamie and a small team of expert digital creators.
 
-**Checked and dated:** facts checked against official sources on 25 December 2026. Next check due 25 June 2027. Version 1.0.
+**Checked and dated:** pack version 3, with the files and PDF dated 18 December 2026. Next check due 18 June 2027.
 **Sources you can see:** the pack lists every official source it uses, with links and access dates.
 **Signed off:** built by one writer, checked by a separate checker before sale.
 **The Accuracy Promise:** if we missed a change and a fact is wrong, tell us. We correct the pack and send the update, or refund that pack in full.
@@ -205,8 +205,8 @@ This pack is general guidance, not legal, tax or financial advice. It does not m
 ### Letting Agency Pack: One Branch (£99)
 
 - Meta title: `Letting Agency Pack, one branch, England | UK Pro Digital` (55 characters)
-- Meta description: `15 parts, 128 pages, 15 Word files and 3 workbooks for an England letting agency branch. Checked 25 December 2026. £99 once, VAT included.` (148 characters)
-- Top block: "Checked 25 December 2026. Next check 25 June 2027. England only. Written in Cardiff, checked by a separate checker."
+- Meta description: `15 parts, 128 pages, 15 Word files and 3 workbooks for an England letting agency branch. Pack version 18 December 2026. £99 once, VAT included.` (143 characters)
+- Top block: "Pack version 18 December 2026 (files built and checked 16 December 2026, re-audited 18 December 2026). Next check due 18 June 2027. England only. Written in Cardiff, signed off by a named checker."
 - Problem: "The Renters' Rights Act and the PRS Database add steps, letters and records to every branch. One missed date costs more than this pack."
 - Proof: "15 parts, 128 pages, 15 editable Word files and 3 Excel workbooks, including a register tracker and a property compliance record. Client letters, a chase-up sequence, a staff briefing and an agency compliance manual."
 - Objection line: "A free checklist covers one rule. This pack covers the branch file: who does what, the letters, the registers and the calendar to December 2027."
@@ -215,8 +215,8 @@ This pack is general guidance, not legal, tax or financial advice. It does not m
 ### Accountancy AML Pack: One Practice (£99)
 
 - Meta title: `Accountancy AML Pack, one practice | UK Pro Digital` (50 characters)
-- Meta description: `12 parts, 81 pages, 6 Excel registers and 5 Word templates: risk assessment, client checks, monitoring and records. Checked 25 December 2026. £99.` (150 characters)
-- Top block: "Checked 25 December 2026. Next check 25 June 2027. Updated for the Money Laundering and Terrorist Financing (Amendment) Regulations 2026, in force 30 June 2026."
+- Meta description: `12 parts, 81 pages, 6 Excel registers and 5 Word templates: risk assessment, client checks, monitoring and records. Pack version 18 December 2026. £99.` (151 characters)
+- Top block: "Pack version 18 December 2026 (files built and checked 16 December 2026, re-audited 18 December 2026). Next check due 18 June 2027. Updated for the Money Laundering and Terrorist Financing (Amendment) Regulations 2026, in force 30 June 2026."
 - Problem: "HMRC or your professional body can ask for the file at any time. A policy alone is not the file."
 - Proof: "12 parts, 81 pages, 6 Excel registers and 5 editable Word templates, including the practice risk assessment, client due diligence, ongoing monitoring and a sources and change log."
 - Objection line: "Free templates give you a policy. This pack gives you the registers, the letters and the review records around it."
@@ -225,8 +225,8 @@ This pack is general guidance, not legal, tax or financial advice. It does not m
 ### Subscription Rules Pack (£49)
 
 - Meta title: `Consumer Subscription Rules Pack 2027 | UK Pro Digital` (52 characters)
-- Meta description: `New UK subscription rules start 1 January 2027. 102 pages, 29 templates and notices, 3 Excel workbooks. £49 once, VAT included.` (133 characters)
-- Top block: "Checked 25 December 2026. Law stated as at 18 December 2026. UK-wide."
+- Meta description: `New UK subscription rules start 1 January 2027. 102 pages, 29 templates and notices, 3 Excel workbooks. £49 once, VAT included.` (127 characters)
+- Top block: "Pack version 18 December 2026. Law stated as at 18 December 2026. Next check due 18 June 2027. UK-wide."
 - Problem: "From 1 January 2027, renewing contracts need new notices, a second cooling-off period and easy online cancelling. The first contracts caught are the ones sold on or after that date."
 - Proof: "102 pages, 29 fill-in templates and notices, 3 Excel workbooks, a 34-page plain-English guide and a 49-duty audit workbook."
 - Free step: "Not sure if you are ready? Start with the free one-page Pre-Launch Checklist."
