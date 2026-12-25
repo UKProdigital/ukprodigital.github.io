@@ -1,6 +1,6 @@
 # 01. Business model and offer redesign
 
-Status: ready for Jamie to approve. Nothing in this file is live yet except the existing one-off prices, which stay as they are.
+Status: prices and the Accuracy Promise approved by Buffy for Jamie on 25 December 2026. The new offers are not live yet. Existing one-off pack prices and licence editions stay exactly as they are.
 Date: 25 December 2026.
 Owner: Jamie (decisions and pricing approval), agents (build and copy).
 
@@ -93,7 +93,7 @@ A Pack Check is a written review of a buyer's completed policy against the dated
 
 ## The Accuracy Promise
 
-This is the guarantee. Draft wording for Jamie to approve before it goes on sale pages.
+This is the guarantee. Approved by Buffy for Jamie on 25 December 2026. Use it exactly as written on every pack card, sales page and in the Terms of sale.
 
 > **The Accuracy Promise**
 > Every pack states the date its facts were checked and lists the official sources it uses.
@@ -193,14 +193,21 @@ What matters for the model:
 - Stop discounting. Add value or extend the licence instead.
 - Stop saying "updates included" anywhere until Keep It Current is live.
 
-## What Jamie must decide before build
+## Decisions on the new offers
 
-1. Approve the Accuracy Promise wording, or edit it.
-2. Approve Keep It Current prices: £19, £39, £99, £249.
-3. Approve Tailored Edition prices: £249, £449, £699, and Pack Check at £79.
-4. Confirm whether Pack Check is document checking only. If yes, add a line to the Terms of sale and the site FAQ: "Pack Check is a document review against a published checklist, not legal advice."
-5. Confirm the first three packs to put into Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
-6. Approve a named human reviewer. Recommendation: pay a real accountant or solicitor per pack review, or agree a revenue share, and name them on the pack. Do not invent a reviewer. Until then, the pack states the truth: written by Jamie Fitton, checked by a separate checker in Cardiff.
+Approved by Buffy for Jamie on 25 December 2026:
+
+1. The Accuracy Promise, exactly as written above.
+2. Keep It Current at £19, £39, £99 and £249 a year. One payment a year, no auto-renewal, reminder 14 days before the end.
+3. Tailored Edition from £249, £449 and £699. Pack Check at £79.
+4. Existing one-off pack prices and licence editions stay exactly as they are.
+
+Still open:
+
+5. Confirm that Pack Check is document checking only, not legal advice. Add to the Terms of sale and the site FAQ: "Pack Check is a document review against a published checklist, not legal advice."
+6. Confirm the first packs for Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
+7. Approve a named human reviewer. Recommendation: pay a real accountant or solicitor per pack review, or agree a revenue share, and name them on the pack. Do not invent a reviewer. Until then, the pack states the truth: written by Jamie Fitton, checked by a separate checker in Cardiff.
+8. Confirm that each priority pack file contains a change log and carries a checked date of 25 December 2026, the date now shown on the site. If a pack's real checked date is different, change it on the site and in the matching listing.
 
 ## Sources used in this file
 

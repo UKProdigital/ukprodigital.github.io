@@ -3,6 +3,14 @@
 Prepared for Jamie Fitton, 25 December 2026.
 This folder holds the full strategy, copy, processes and plans for moving UK Pro Digital from selling commodity document packs to selling checked, dated, accountable compliance confidence.
 
+## Approved on 25 December 2026 (Buffy, for Jamie)
+
+- The Accuracy Promise, exactly as written in `01-business-model.md`. The short line and a checked/dated stamp are now on the four priority pack cards on the home page.
+- Keep It Current at £19 / £39 / £99 / £249 a year. One payment a year, no auto-renewal, reminder 14 days before the end.
+- Tailored Edition at £249 / £449 / £699. Pack Check at £79.
+- Existing one-off pack prices and licence editions stay exactly as they are.
+- None of the new offers are live yet. The final Payhip and Gumroad copy is in `08-new-listings.md`.
+
 ## Read in this order
 
 | File | What it covers | Use it for |
@@ -14,17 +22,28 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 | [05-marketing-distribution.md](05-marketing-distribution.md) | Payhip and Gumroad listing rewrites, Pinterest, local partners, trade bodies, outreach sequences, negotiation script | Get the first sales and partners |
 | [06-operations-scaling.md](06-operations-scaling.md) | Provenance template, check routine, change triage, SLAs, custom delivery, tools, Terms checklist | Run the trust layer without it taking over |
 | [07-90-day-plan.md](07-90-day-plan.md) | One-page business plan, three realistic scenarios, 90-day plan by phase, KPI dashboard, risks | Run the next 90 days |
+| [08-new-listings.md](08-new-listings.md) | Final Payhip and Gumroad copy for Keep It Current, Tailored Edition and Pack Check, with licence, refund and Terms of sale text | Create the new listings after Jamie confirms |
 | [pricing-model.csv](pricing-model.csv) | Every offer, licence, price, billing and status | Spreadsheet import |
 | [90-day-plan.csv](90-day-plan.csv) | 42 tasks with owner, impact, effort, priority score, metric, dependency | Project tracking |
 
 ## What changed on the website on 25 December 2026
 
+First pass:
+
 - New free guide: `guides/ai-policy-template-uk.html`, written for the search "AI policy template UK".
 - New free guide: `guides/aml-policy-letting-agents.html`, written for "AML policy for letting agents".
 - Guides index updated to list both.
 - Home page: a trust band under the hero, and richer Organization schema.
-- `sitemap.xml` rebuilt with accurate dates and the two new pages.
+- `sitemap.xml` rebuilt with accurate dates and 31 live URLs, including the two new pages.
 - No prices, licences, Payhip links, Gumroad links or email forms were changed.
+
+Second pass:
+
+- Checked/dated stamp and the short Accuracy Promise line added to the four priority pack cards on the home page: Subscription Rules Pack, Letting Agency Pack, Accountancy AML Pack and AI Governance Pack.
+- "What you get beyond the file" block added to each of those four cards: check record and date, sources named, change log, and the named person who signs each pack off.
+- New `08-new-listings.md` with the final Payhip and Gumroad copy and Terms of sale text for Keep It Current, Tailored Edition and Pack Check.
+- `01-business-model.md` updated to record what Buffy approved for Jamie and what is still open.
+- No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
 
 ## Ground rules used in this folder
 
@@ -37,7 +56,7 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 
 ## Facts verified on 25 December 2026
 
-- The live site and sitemap return HTTP 200 to a normal browser and to a Googlebot user agent. The sitemap is valid, has 29 URLs, and every URL exists. `robots.txt` allows all and points to the sitemap. All pages have a unique title, meta description and canonical. The Search Console "Couldn't fetch" fault is therefore not caused by the public files. See `03-website-seo.md` for the fix steps.
+- The live site and sitemap return HTTP 200 to a normal browser and to a Googlebot user agent. The sitemap is valid, has 31 URLs, and every URL exists. `robots.txt` allows all and points to the sitemap. All pages have a unique title, meta description and canonical. The Search Console "Couldn't fetch" fault is therefore not caused by the public files. See `03-website-seo.md` for the fix steps.
 - Payhip Free plan charges 5% per sale. Gumroad charges 10% plus $0.50 per direct sale and 30% for Discover sales.
 - The new UK subscription contract rules start on 1 January 2027. SI 2026/1275 was made on 3 December 2026 and the government guidance was updated on 10 December 2026.
 - The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (SI 2026/621) came into force on 30 June 2026. Letting agency work is in scope at a monthly rent of £10,000 or more.
