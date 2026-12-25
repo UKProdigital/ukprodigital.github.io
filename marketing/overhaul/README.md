@@ -68,6 +68,7 @@ Fourth pass, from the Accountancy AML Pack v2.0 change log:
 - Check cycle step 3 in `09-keep-it-current.md` now tells the check lead to read each covered pack's own wording and log any clash in `10-pack-wording-defects.md`.
 - `08-new-listings.md`, `04-sales-pages-copy.md`, `05-marketing-distribution.md` and `01-business-model.md` carry the same dates and record wording. The two Accountancy outreach lines in `05-marketing-distribution.md` now name version 2.0 and 16 December 2026, not 30 June 2026.
 - No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
+- The four corrected cards were checked on the live site at 390px after the build: no sideways scroll (375px document width, no overflow), and all four stamps and all four beyond-the-file blocks fit on the phone. Accountancy shows "Pack version 16 December 2026 · Next check due 16 June 2027". Letting, Subscription Rules and AI show "Next check due June 2027, set by UK Pro Digital". Screenshots were saved outside the repo at `shots/cbe3014-*.png`.
 
 ## Ground rules used in this folder
 
