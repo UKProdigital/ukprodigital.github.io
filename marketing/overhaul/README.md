@@ -53,6 +53,7 @@ Third pass, from the real pack files:
 - Subscription Rules now names the sources appendix (`12_Sources-Appendix.pdf`) instead of a change log. AI Governance (`Change log.docx`), Letting Agency (`14-Change-Log.pdf` and `.docx`) and Accountancy AML (`12-sources-and-changelog.pdf` and `.docx`) name their change log files.
 - Sign-off line now reads "signed off by a named checker". No reviewer is named until Jamie gives a name.
 - `08-new-listings.md` and `04-sales-pages-copy.md` carry the same dates and record wording. Pack Check scope sentence added to its Terms and FAQ copy in `08-new-listings.md`.
+- The four corrected cards were checked again at 390px after the build: no sideways scroll, and the new stamps and beyond-the-file blocks fit.
 
 ## Ground rules used in this folder
 
