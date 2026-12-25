@@ -43,6 +43,7 @@ Second pass:
 - "What you get beyond the file" block added to each of those four cards: check record and date, sources named, change log, and the named person who signs each pack off.
 - New `08-new-listings.md` with the final Payhip and Gumroad copy and Terms of sale text for Keep It Current, Tailored Edition and Pack Check.
 - `01-business-model.md` updated to record what Buffy approved for Jamie and what is still open.
+- Home page and the two new guides checked at 390px: no sideways scroll. The four new stamps, promise boxes and beyond-the-file blocks fit on a phone, the guide tables fit, and the menu opens and closes.
 - No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
 
 ## Ground rules used in this folder
