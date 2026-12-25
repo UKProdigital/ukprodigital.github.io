@@ -266,7 +266,7 @@ figcaption {
 .pack-links .textlink:hover { color: var(--brass-dark); }
 
 /* ---------- Free resources ---------- */
-.sample-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.sample-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .sample { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 20px 18px 18px; background: var(--paper); display: flex; flex-direction: column; }
 .sample .tag { font-size: 11px; margin-bottom: 8px; }
 .sample h3 { font-size: 20px; line-height: 1.2; margin-bottom: 8px; }
@@ -345,7 +345,7 @@ figcaption {
   content: "+"; position: absolute; right: 4px; top: 15px; font-family: var(--sans);
   font-size: 24px; font-weight: 400; color: var(--brass-dark); line-height: 1;
 }
-.faq details[open] summary::after { content: "–"; }
+.faq details[open] summary::after { content: "-"; }
 .faq .answer { padding: 0 0 20px; max-width: 760px; color: #33312c; font-size: 16.5px; }
 .faq .answer p:last-child { margin-bottom: 0; }
 
