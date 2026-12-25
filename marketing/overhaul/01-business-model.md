@@ -66,7 +66,7 @@ Do not cut the £99 packs to match the £9 templates. Atka Legal sells an AI Acc
 | Update Light | Buyer of a £19 to £29 pack | £19 | Two scheduled checks a year, a dated update note even if nothing changed, updated files if a rule or official page changes |
 | Update Core | Buyer of a £49 to £99 pack | £39 | Same as Update Light, plus an alert within 10 working days when a named official source changes and the pack is affected |
 | Update Licence | Buyer of a licence edition | £99 | Cover for up to 5 named users in one business, plus a change note they can forward to branches or clients |
-| Update Partner | Tailored Edition or partner editions | £249 | Up to 3 editions, plus a named contact and a monthly check of the partner's named sources |
+| Update Partner | Tailored Edition or partner editions | £249 | Up to 3 editions, plus a named contact and a monthly source watch (we write only when a change could affect an edition) |
 
 Discount for early buyers: the first 50 Update Core subscribers pay £29 a year for as long as they stay. Do not advertise this until the service is live. It rewards the buyers who take the risk on a new service.
 
@@ -121,8 +121,8 @@ The full subscriber rules, tier lists, update note, reminder and check-cycle pro
 
 For each subscribed pack, the named sources are listed on its provenance page. For example:
 - AI Governance Pack: ICO guidance on AI and data protection, ICO automated decision-making guidance, the Data (Use and Access) Act 2025, the ICO data protection fee, ACAS guidance on AI in the workplace, GOV.UK and Companies House identity verification pages.
-- Accountancy AML Pack: Money Laundering Regulations 2017 as amended by SI 2026/621 (in force 30 June 2026), HMRC anti-money laundering guidance for supervised businesses (AMLG2000 and updates), HMRC fees page, CCAB Anti-Money Laundering and Counter-Terrorist Financing Guidance for the Accountancy Sector 2026, Companies House identity verification guidance.
-- Letting Agency Pack: HMRC AMLG2300 and AMLG3300, MLR 2017 and SI 2026/621, GOV.UK Renters' Rights Act guidance, the PRS Database guidance, client money protection, redress scheme and deposit protection rules.
+- Accountancy AML Pack: Money Laundering Regulations 2017 and the 2026 amendments, Companies Act 2006 and Companies House identity verification guidance, CCAB AML guidance for the accountancy sector 2026, ICAEW, ACCA, CIOT and ATT AML guidance, FCA and HM Treasury supervision reform, Proceeds of Crime Act 2002, NCA guidance, the UK Sanctions List and OFSI guidance, and UK GDPR and Data Protection Act 2018.
+- Letting Agency Pack: HMRC AMLG2300 and AMLG3300, the Money Laundering Regulations 2017 and the 2026 amendments, GOV.UK Renters' Rights Act guidance, the PRS Database guidance, client money protection, redress scheme and deposit protection rules.
 - Subscription Rules Pack: DMCC Act 2024 Part 4 Chapter 2, SI 2026/1275, SI 2026/1365, the Department for Business, Innovation, Science and Trade subscription contracts guidance published 10 December 2026.
 - When Someone Dies: GOV.UK Tell Us Once, HMCTS probate guidance, tell the registrar guidance, ONS and GOV.UK information on death registration.
 - Executor Pack 2027: HMRC inheritance tax and pension changes from 6 April 2027, HMCTS probate guidance, HMRC forms and deadlines.
@@ -131,14 +131,14 @@ For each subscribed pack, the named sources are listed on its provenance page. F
 
 ### How often
 
-- Two scheduled checks a year, six months apart. Each check ends with a dated note.
-- Ad hoc check within 10 working days of a named official source publishing a change that could affect the pack.
+- Two scheduled checks a year, six months apart. Each check ends with a dated note. Cover starts on the payment date and gives the next two scheduled check dates.
+- Update Core, Update Licence and Update Partner also get an alert within 10 working days when a named official source publishes a change that could affect the pack. Update Light has scheduled checks only.
 - Each pack shows "Checked [date] · Next check [date]".
 
 ### What happens when rules change
 
 1. Triage within 5 working days. Is the pack affected: yes, no, or not sure?
-2. If yes: update the pack, run the checker, publish the new version with a change log entry, email subscribers within 20 working days of the official publication.
+2. If yes: update the pack, run the checker, publish the new version with a change log entry, and email subscribers on Update Core, Update Licence and Update Partner within 20 working days of the official publication. Update Light buyers get the update at their next scheduled check.
 3. If no: log the reason and tell subscribers in the next update note.
 4. If the change is large enough to need a new edition: subscribers get the new edition free for the rest of their current year. No one pays twice for the same year.
 5. If UK Pro Digital misses its own 20 working day target: every affected subscriber gets a 50% credit off their next year.
@@ -207,13 +207,15 @@ Approved by Buffy for Jamie on 25 December 2026:
 Confirmed by Buffy on 25 December 2026:
 
 5. Pack Check is written document checking only, not legal or tax advice, and it does not make a pack compliant. The Terms and FAQ copy is in `08-new-listings.md`.
-6. Pack dates and records, checked against the pack files: Accountancy AML Pack v2.0 and Letting Agency Pack v2.0 were built and checked on 16 December 2026 and re-audited in the live pack audit on 18 December 2026. Subscription Rules Pack v1.0 files are dated 18 December 2026, with the law stated as at 18 December 2026. AI Governance Pack v3 files and PDF are dated 18 December 2026. Cards show "Pack version 18 December 2026 · Next check due 18 June 2027".
-7. Change logs exist in the AI Governance Pack (`Change log.docx`), Letting Agency Pack (`14-Change-Log.pdf` and `.docx`) and Accountancy AML Pack (`12-sources-and-changelog.pdf` and `.docx`). Subscription Rules Pack has no change log and includes `12_Sources-Appendix.pdf`. Do not add a change log or rebuild that pack.
+6. Pack dates and records, checked against the pack files and the Accountancy AML Pack v2.0 change log: Accountancy AML Pack v2.0 is dated 16 December 2026, with all sources checked on 16 December 2026 and next review 16 June 2027 as stated in Part 12. Letting Agency Pack v2.0 files were built and checked on 16 December 2026 and re-audited in the live pack audit on 18 December 2026. Subscription Rules Pack v1.0 files are dated 18 December 2026, with the law stated as at 18 December 2026. AI Governance Pack v3 files and PDF are dated 18 December 2026. Where a pack states its own next review date, that date wins. Where it states none, the site says "Next check due June 2027, set by UK Pro Digital". The Accountancy card shows "Pack version 16 December 2026 · Next check due 16 June 2027". The other three show "Next check due June 2027, set by UK Pro Digital".
+7. Change logs exist in the AI Governance Pack (`Change log.docx`), Letting Agency Pack (`14-Change-Log.pdf` and `14-Change-Log.docx`) and Accountancy AML Pack (Part 12, Sources, dates and changelog: `12-sources-and-changelog.pdf` and `.docx`). Subscription Rules Pack has no change log and includes `12_Sources-Appendix.pdf`. Do not add a change log or rebuild that pack.
+8. Keep It Current coverage rules approved by Buffy for Jamie on 25 December 2026. All eight rules in `09-keep-it-current.md` section 9 are settled.
+9. Pack wording defects recorded in `10-pack-wording-defects.md`: the Letting Agency Pack v2.0 annual licence and free updates wording in `word/13-Sources-and-Dates.docx` and `word/14-Change-Log.docx`; and the Accountancy AML Pack v2.0 Part 12 header prices (£149 and £399) that differ from the live prices (£99 and £299). Record only. Do not rebuild or re-upload either pack.
 
 Still open:
 
-8. Confirm the first packs for Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
-9. Approve a named external reviewer. Do not name anyone on the site or in the listings yet. Site cards and new listings say "signed off by a named checker" until Jamie gives a name.
+10. Confirm the first packs for Keep It Current. Recommendation: AI Governance Pack, Letting Agency Pack and Subscription Rules Pack. They face the most rule movement in 2027.
+11. Approve a named external reviewer. Do not name anyone on the site or in the listings yet. Site cards and new listings say "signed off by a named checker" until Jamie gives a name.
 
 ## Sources used in this file
 

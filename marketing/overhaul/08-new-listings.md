@@ -2,7 +2,7 @@
 
 Prepared for Jamie Fitton. Updated 25 December 2026.
 
-Status: final copy, approved prices, ready to paste. Prices and the Accuracy Promise were approved by Buffy for Jamie on 25 December 2026. Pack dates and records were corrected from the pack files on 25 December 2026.
+Status: final copy, approved prices, ready to paste. Prices and the Accuracy Promise were approved by Buffy for Jamie on 25 December 2026. Pack dates and records were corrected from the pack files on 25 December 2026. Accountancy's next review is 16 June 2027, the date stated in Part 12 of the pack. The Letting, Subscription Rules and AI Governance records state no next review date, so those cards say "June 2027, set by UK Pro Digital".
 
 Nothing in this file is live. Do not create the products or change any live Payhip or Gumroad listing until Jamie says go. Do not change existing one-off pack prices or licence editions.
 
@@ -23,17 +23,22 @@ All prices include VAT. Existing one-off packs and licence editions stay exactly
 
 ## Pack dates and records
 
-These are the real dates and records from the pack files, confirmed by Buffy for Jamie on 25 December 2026. Use only these dates. Never show a check date that is not recorded in the files. The next check is due on 18 June 2027.
+These are the real dates and records from the pack files, confirmed by Buffy for Jamie on 25 December 2026, and the Accountancy AML Pack v2.0 change log supplied on 25 December 2026. Use only these dates. Never show a check date that is not recorded in the files. Where a pack states its own next review date, that date wins. Where it states none, word our commitment as ours: "Next check due June 2027, set by UK Pro Digital".
 
-| Pack | Version | Real check record | Record inside the pack |
-| --- | --- | --- | --- |
-| Accountancy AML Pack (one practice and firm licence) | v2.0 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 12-sources-and-changelog.pdf and 12-sources-and-changelog.docx |
-| Letting Agency Pack (single and ten-branch) | v2.0 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 14-Change-Log.pdf and 14-Change-Log.docx |
-| Subscription Rules Pack | v1.0 | Files dated 18 December 2026. Law stated as at 18 December 2026. | 12_Sources-Appendix.pdf. There is no change log in this pack. Do not rebuild or re-upload it. |
-| AI Governance Pack | v3 | Files and PDF dated 18 December 2026. | Change log.docx |
+| Pack | Version and version date | Real check record | Next review | Record inside the pack |
+| --- | --- | --- | --- | --- |
+| Accountancy AML Pack (one practice and firm licence) | v2.0, 16 December 2026 | All sources checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | 16 June 2027, the review date stated in the pack (Part 12). | 12-sources-and-changelog.pdf and 12-sources-and-changelog.docx (Part 12, Sources, dates and changelog) |
+| Letting Agency Pack (single and ten-branch) | v2.0, 16 December 2026 | Files built and checked on 16 December 2026. Re-audited in the live pack audit on 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | 14-Change-Log.pdf and 14-Change-Log.docx |
+| Subscription Rules Pack | v1.0, 18 December 2026 | Files dated 18 December 2026. Law stated as at 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | 12_Sources-Appendix.pdf. There is no change log in this pack. Do not rebuild or re-upload it. |
+| AI Governance Pack | v3, 18 December 2026 | Files and PDF dated 18 December 2026. | None stated in the records we have. Site says: "Next check due June 2027, set by UK Pro Digital". | Change log.docx |
 
-- The site stamp reads: "Pack version 18 December 2026 · Next check due 18 June 2027". The Subscription Rules stamp also says "Law stated as at 18 December 2026".
+- Accountancy stamp: "Pack version 16 December 2026 · Next check due 16 June 2027".
+- Letting stamp: "Pack version 16 December 2026 · Next check due June 2027, set by UK Pro Digital".
+- Subscription stamp: "Pack version 18 December 2026 · Law stated as at 18 December 2026 · Next check due June 2027, set by UK Pro Digital".
+- AI stamp: "Pack version 18 December 2026 · Next check due June 2027, set by UK Pro Digital".
 - Do not describe a change log on the Subscription Rules Pack. Name the sources appendix instead.
+- Do not copy the prices printed in the Accountancy AML Pack Part 12 header (£149 and £399). The live prices are £99 and £299 and are not changing. See `10-pack-wording-defects.md`.
+- The Letting Agency Pack v2.0 files contain an annual licence and free updates promise that clashes with the one-off licence rule and Keep It Current. See `10-pack-wording-defects.md`. Do not repeat it in any listing.
 - The named external reviewer is still open. Do not name anyone on the site or in the listings yet. Use "signed off by a named checker".
 
 ## The Accuracy Promise: use exactly
@@ -64,7 +69,7 @@ Wrong or out-of-date fact we missed? Tell us. We check it against the official s
 5. Replace `[Terms link]` with `https://payhip.com/UKProdigital/blog/news/terms-of-sale`.
 6. Add the Terms clauses in section 8 to the Terms of sale before any new listing goes live.
 7. Keep the existing line honest: every pack is still a one-off download. Keep It Current is a separate yearly service. Do not say "updates included" on any current pack listing.
-8. Use only the pack dates in "Pack dates and records". The site stamp reads "Pack version 18 December 2026 · Next check due 18 June 2027". Never show a check date that is not recorded in the pack files.
+8. Use only the pack dates in "Pack dates and records". Accountancy shows "Pack version 16 December 2026 · Next check due 16 June 2027". Where a pack states no next review date, show "Next check due June 2027, set by UK Pro Digital". Never show a check date that is not recorded in the pack files.
 9. Do not name a reviewer on any listing. The line is "signed off by a named checker" until Jamie gives a name.
 
 ## 1. Keep It Current (four plans)
@@ -557,7 +562,7 @@ What to send
 What we check against
 We use the dated checklist and the official sources named in the matching pack. For example:
 - AI Governance Pack: ICO guidance on AI and data protection, ICO automated decision-making guidance and the Data (Use and Access) Act 2025.
-- Accountancy AML Pack: HMRC anti-money laundering guidance, the Money Laundering Regulations 2017 as amended on 30 June 2026 and the CCAB AML guidance for the accountancy sector 2026.
+- Accountancy AML Pack: the Money Laundering Regulations 2017 and the 2026 amendments, Companies House identity verification guidance, FCA and HM Treasury supervision reform, and the CCAB AML guidance for the accountancy sector 2026.
 If you need a different pack, tell us which one.
 
 What it is not

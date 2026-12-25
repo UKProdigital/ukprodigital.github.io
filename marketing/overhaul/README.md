@@ -10,6 +10,7 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 - Tailored Edition at £249 / £449 / £699. Pack Check at £79.
 - Existing one-off pack prices and licence editions stay exactly as they are.
 - None of the new offers are live yet. The final Payhip and Gumroad copy is in `08-new-listings.md`.
+- All eight Keep It Current coverage rules in `09-keep-it-current.md` section 9. They are settled and written in as rules.
 
 ## Read in this order
 
@@ -23,7 +24,8 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 | [06-operations-scaling.md](06-operations-scaling.md) | Provenance template, check routine, change triage, SLAs, custom delivery, tools, Terms checklist | Run the trust layer without it taking over |
 | [07-90-day-plan.md](07-90-day-plan.md) | One-page business plan, three realistic scenarios, 90-day plan by phase, KPI dashboard, risks | Run the next 90 days |
 | [08-new-listings.md](08-new-listings.md) | Final Payhip and Gumroad copy for Keep It Current, Tailored Edition and Pack Check, with licence, refund and Terms of sale text | Create the new listings after Jamie confirms |
-| [09-keep-it-current.md](09-keep-it-current.md) | How Keep It Current works for subscribers: packs by tier, two six-month checks a year, update note and worked example, 14-day reminder, mid-year changes, check-cycle process, limits, decisions | Approve the coverage rules, then use it to fulfil Keep It Current |
+| [09-keep-it-current.md](09-keep-it-current.md) | How Keep It Current works for subscribers: packs by tier, two six-month checks a year, update note with the real Accountancy AML Pack v2.0 worked example, 14-day reminder, mid-year changes, check-cycle process, limits, eight settled rules | Use it to fulfil Keep It Current |
+| [10-pack-wording-defects.md](10-pack-wording-defects.md) | Wording inside pack files that clashes with the one-off licence rule or Keep It Current, with the exact quote and file names | Record only. Do not rebuild or re-upload. Give to Jamie |
 | [pricing-model.csv](pricing-model.csv) | Every offer, licence, price, billing and status | Spreadsheet import |
 | [90-day-plan.csv](90-day-plan.csv) | 42 tasks with owner, impact, effort, priority score, metric, dependency | Project tracking |
 
@@ -56,6 +58,17 @@ Third pass, from the real pack files:
 - `08-new-listings.md` and `04-sales-pages-copy.md` carry the same dates and record wording. Pack Check scope sentence added to its Terms and FAQ copy in `08-new-listings.md`.
 - The four corrected cards were checked again at 390px after the build: no sideways scroll, and the new stamps and beyond-the-file blocks fit.
 
+Fourth pass, from the Accountancy AML Pack v2.0 change log:
+
+- All eight Keep It Current coverage decisions were approved by Buffy for Jamie on 25 December 2026 and written into `09-keep-it-current.md` section 9 as settled rules, not options.
+- `09-keep-it-current.md` section 4 worked example rewritten from the real Part 12 change log supplied by Buffy: version 2.0, 16 December 2026, Elite review rebuild, the corrected items and added items, sources rechecked 16 December 2026, version 1.0 dated 14 December 2026, and next review 16 June 2027. No SI 2026/621 and no "in force 30 June 2026" claim appear in the worked example. Note: the Part 12 source table and official links in the supplied file do list SI 2026/621 and its 30 June 2026 start, but the change log section does not. Pack copy follows the change log.
+- Pack dates matched to the pack records: Accountancy shows "Pack version 16 December 2026 · Next check due 16 June 2027", the next review stated in the pack. Letting shows "Pack version 16 December 2026 · Next check due June 2027, set by UK Pro Digital". Subscription Rules and AI Governance show "Next check due June 2027, set by UK Pro Digital". The Letting, Subscription Rules and AI Governance records state no next review date.
+- Accountancy card "Sources named" line corrected to the Part 12 source list: "the 2026 amendments" replaces "as amended on 30 June 2026", HMRC guidance is removed because Part 12 does not list it, and Companies House, CCAB, FCA and HM Treasury, and ICAEW, ACCA, CIOT and ATT are named.
+- New `10-pack-wording-defects.md`: Letting Agency Pack v2.0 wording in `word/13-Sources-and-Dates.docx` and `word/14-Change-Log.docx` promises checks twice a year and free updates for 12 months, which clashes with the one-off licence and Keep It Current. It also records that the Accountancy AML Pack v2.0 Part 12 header prints £149 and £399 against live prices of £99 and £299. Record only. Do not rebuild or re-upload.
+- Check cycle step 3 in `09-keep-it-current.md` now tells the check lead to read each covered pack's own wording and log any clash in `10-pack-wording-defects.md`.
+- `08-new-listings.md`, `04-sales-pages-copy.md`, `05-marketing-distribution.md` and `01-business-model.md` carry the same dates and record wording. The two Accountancy outreach lines in `05-marketing-distribution.md` now name version 2.0 and 16 December 2026, not 30 June 2026.
+- No live prices, Payhip or Gumroad listings, MailerLite settings or social accounts were changed.
+
 ## Ground rules used in this folder
 
 - Plain English, short sentences, active voice, no em dashes.
@@ -70,7 +83,7 @@ Third pass, from the real pack files:
 - The live site and sitemap return HTTP 200 to a normal browser and to a Googlebot user agent. The sitemap is valid, has 31 URLs, and every URL exists. `robots.txt` allows all and points to the sitemap. All pages have a unique title, meta description and canonical. The Search Console "Couldn't fetch" fault is therefore not caused by the public files. See `03-website-seo.md` for the fix steps.
 - Payhip Free plan charges 5% per sale. Gumroad charges 10% plus $0.50 per direct sale and 30% for Discover sales.
 - The new UK subscription contract rules start on 1 January 2027. SI 2026/1275 was made on 3 December 2026 and the government guidance was updated on 10 December 2026.
-- The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (SI 2026/621) came into force on 30 June 2026. Letting agency work is in scope at a monthly rent of £10,000 or more.
+- The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (SI 2026/621) came into force on 30 June 2026. Letting agency work is in scope at a monthly rent of £10,000 or more. This research fact stays in the guides and reports. Pack copy uses only the change log wording, as recorded in the fourth pass above.
 - HMRC money laundering supervision fees: £300 application fee, £400 per premises, with a small business reduction for turnover under £5,000.
 - CCAB published the AML guidance for the accountancy sector 2026, based on law as at 1 July 2026.
 - 570,988 deaths were registered in England and Wales in 2025. 295,416 grants of representation were issued. There were about 5,125 UK funeral-directing providers in the latest comparable count.
