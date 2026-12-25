@@ -1,0 +1,30 @@
+offer_id,offer,ladder_step,licence_scope,price_gbp,vat_included,billing,updates_included,status,notes
+F01,Free dated guide or sample,1 Free,Personal or one business use,0,Yes,One-off,None,Live,"Lead magnet. Links to a paid pack. No card."
+F02,Rule Watch monthly email,1 Free,Email subscriber,0,Yes,One-off,None,Proposed,"One email a month with dated rule changes. MailerLite Free plan allows 3 automations only, so send as a campaign."
+P01,When Someone Dies: Family Pack,2 Entry,One household or one family,19,Yes,One-off,None,Live,"Includes document on Scotland and Northern Ireland differences."
+P02,Pension & Inheritance Tax: Executor Pack 2027,2 Entry,One household or one family,19,Yes,One-off,None,Live,
+P03,PRS Database Landlord Kit,2 Entry,One landlord 1 to 5 properties,29,Yes,One-off,None,Live,"Payhip product URL still to be created at time of writing."
+P04,The First Conversation: Difficult Talks at Work,2 Entry,Single site,29,Yes,One-off,None,Live,
+P05,Consumer Subscription Rules Pack 2027,3 Core,Single business,49,Yes,One-off,None,Live,"Time critical: rules start 1 January 2027."
+P06,Shift Manager Starter Kit,3 Core,One workplace,49,Yes,One-off,None,Live,
+P07,AI Governance Pack,3 Core,One business internal use,99,Yes,One-off,None,Live,"Priority pack for Keep It Current."
+P08,Accountancy AML Pack,3 Core,One practice,99,Yes,One-off,None,Live,"Priority pack for Keep It Current candidate."
+P09,Letting Agency Pack: One Branch,3 Core,One branch,99,Yes,One-off,None,Live,"England only. Priority pack for Keep It Current."
+L01,AI Governance Pack Consultant Licence,4 Licence,Up to 10 client businesses,299,Yes,One-off,None,Live,
+L02,Accountancy AML Pack Firm Licence,4 Licence,Up to 10 offices,299,Yes,One-off,None,Live,
+L03,Letting Agency Pack Ten-Branch Licence,4 Licence,Up to 10 branches,299,Yes,One-off,None,Live,
+L04,The First Conversation Firm Licence,4 Licence,Up to 10 sites,99,Yes,One-off,None,Live,
+L05,When Someone Dies Branch Licence,4 Licence,One branch up to 200 families,99,Yes,One-off,None,Live,
+L06,Executor Pack 2027 Firm Licence,4 Licence,Up to 200 families,99,Yes,One-off,None,Live,
+L07,Subscription Rules Pack Firm/adviser Licence,4 Licence,Up to 5 named users in one business,99,Yes,One-off,None,Live,
+L08,HMRC Registration Add-on,4 Licence,One practice,29,Yes,One-off,None,Live,
+T01,Tailored Edition: Single,5 Tailored,One business one pack,249,Yes,One-off,None,Proposed,"10 working days. Pre-filled pack, one sector wording change, branded cover, one revision round."
+T02,Tailored Edition: Multi,5 Tailored,Up to 10 sites or client businesses,449,Yes,One-off,None,Proposed,"15 working days."
+T03,Tailored Edition: Brand,5 Tailored,Up to 10 sites or client businesses plus branding,699,Yes,One-off,None,Proposed,"15 working days."
+T04,Extra revision round,5 Tailored,One pack,49,Yes,One-off,None,Proposed,Inside agreed scope only.
+C01,Pack Check,6 Service,One completed pack,79,Yes,One-off,None,Proposed,"Written gap list in 3 working days. Document checking, not legal advice."
+U01,Keep It Current: Update Light,7 Update,One £19 to £29 pack,19,Yes,Annual one-off renewal,Two scheduled checks a year,Proposed,"No auto-renewal. Reminder 14 days before end."
+U02,Keep It Current: Update Core,7 Update,One £49 to £99 pack,39,Yes,Annual one-off renewal,Two scheduled checks and 10-day change alert,Proposed,"Early buyer price £29 for first 50 subscribers, not advertised until live."
+U03,Keep It Current: Update Licence,7 Update,Licence edition up to 5 named users,99,Yes,Annual one-off renewal,Two scheduled checks plus change notes to forward,Proposed,
+U04,Keep It Current: Update Partner,7 Update,Up to 3 tailored or partner editions,249,Yes,Annual one-off renewal,Two scheduled checks plus monthly source watch and named contact,Proposed,
+B01,Partner edition: co-branded or white-label,8 Partner,One association or network,499,Yes,Annual or per-branch deal,Keep It Current included,Proposed,"Rate card: from £499 a year or £49 per branch a year for 10 or more branches. Negotiate on scope, not discount."

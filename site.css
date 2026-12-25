@@ -167,6 +167,9 @@ figcaption {
 .section-head h2 { font-size: clamp(29px, 3.6vw, 44px); line-height: 1.1; margin-bottom: 14px; max-width: 22em; }
 .section-head p { max-width: 660px; color: var(--muted); margin: 0 0 10px; }
 .section.navy .section-head p { color: #ddd4c4; }
+.trust-band h2 { font-size: clamp(29px, 3.6vw, 44px); line-height: 1.1; margin-bottom: 14px; max-width: 24em; }
+.trust-band .wrap > p { max-width: 660px; color: var(--muted); }
+.trust-band .steps { margin-top: 28px; }
 
 /* ---------- Intro split (what a pack is / author) ---------- */
 .split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 54px; align-items: center; }

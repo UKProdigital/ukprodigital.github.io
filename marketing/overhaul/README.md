@@ -1,0 +1,46 @@
+# UK Pro Digital overhaul: trusted compliance confidence
+
+Prepared for Jamie Fitton, 25 December 2026.
+This folder holds the full strategy, copy, processes and plans for moving UK Pro Digital from selling commodity document packs to selling checked, dated, accountable compliance confidence.
+
+## Read in this order
+
+| File | What it covers | Use it for |
+| --- | --- | --- |
+| [01-business-model.md](01-business-model.md) | Offer ladder, Keep It Current update service, Tailored Edition, Pack Check, Accuracy Promise, pricing logic, unit economics | Decisions Jamie needs to approve |
+| [02-product-differentiation.md](02-product-differentiation.md) | Provenance block, trust signals, dated checks, reviewer statement, clone resistance, niche expansion evidence | Every product and pack build |
+| [03-website-seo.md](03-website-seo.md) | Indexing diagnosis, Search Console fix plan, on-page audit, content plan, two new lead-magnet guides, wireframes | Fix indexing and publish content |
+| [04-sales-pages-copy.md](04-sales-pages-copy.md) | Sales page structure, headlines, full AI Governance Pack rewrite, guarantee, honest proof, objections, CTAs | Rewrite Payhip, Gumroad and site pages |
+| [05-marketing-distribution.md](05-marketing-distribution.md) | Payhip and Gumroad listing rewrites, Pinterest, local partners, trade bodies, outreach sequences, negotiation script | Get the first sales and partners |
+| [06-operations-scaling.md](06-operations-scaling.md) | Provenance template, check routine, change triage, SLAs, custom delivery, tools, Terms checklist | Run the trust layer without it taking over |
+| [07-90-day-plan.md](07-90-day-plan.md) | One-page business plan, three realistic scenarios, 90-day plan by phase, KPI dashboard, risks | Run the next 90 days |
+| [pricing-model.csv](pricing-model.csv) | Every offer, licence, price, billing and status | Spreadsheet import |
+| [90-day-plan.csv](90-day-plan.csv) | 42 tasks with owner, impact, effort, priority score, metric, dependency | Project tracking |
+
+## What changed on the website on 25 December 2026
+
+- New free guide: `guides/ai-policy-template-uk.html`, written for the search "AI policy template UK".
+- New free guide: `guides/aml-policy-letting-agents.html`, written for "AML policy for letting agents".
+- Guides index updated to list both.
+- Home page: a trust band under the hero, and richer Organization schema.
+- `sitemap.xml` rebuilt with accurate dates and the two new pages.
+- No prices, licences, Payhip links, Gumroad links or email forms were changed.
+
+## Ground rules used in this folder
+
+- Plain English, short sentences, active voice, no em dashes.
+- "Business" is used instead of "firm" in new copy and strategy, except where an existing product name contains "Firm Licence".
+- No fake reviews, star ratings, customer counts, awards or testimonials.
+- Every factual claim has a source with a URL and the date it was opened.
+- General guidance, not legal, tax or financial advice.
+- Nothing in this folder changes live prices, sends email or posts to social media.
+
+## Facts verified on 25 December 2026
+
+- The live site and sitemap return HTTP 200 to a normal browser and to a Googlebot user agent. The sitemap is valid, has 29 URLs, and every URL exists. `robots.txt` allows all and points to the sitemap. All pages have a unique title, meta description and canonical. The Search Console "Couldn't fetch" fault is therefore not caused by the public files. See `03-website-seo.md` for the fix steps.
+- Payhip Free plan charges 5% per sale. Gumroad charges 10% plus $0.50 per direct sale and 30% for Discover sales.
+- The new UK subscription contract rules start on 1 January 2027. SI 2026/1275 was made on 3 December 2026 and the government guidance was updated on 10 December 2026.
+- The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (SI 2026/621) came into force on 30 June 2026. Letting agency work is in scope at a monthly rent of £10,000 or more.
+- HMRC money laundering supervision fees: £300 application fee, £400 per premises, with a small business reduction for turnover under £5,000.
+- CCAB published the AML guidance for the accountancy sector 2026, based on law as at 1 July 2026.
+- 570,988 deaths were registered in England and Wales in 2025. 295,416 grants of representation were issued. There were about 5,125 UK funeral-directing providers in the latest comparable count.
