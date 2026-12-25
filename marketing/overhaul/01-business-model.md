@@ -115,6 +115,8 @@ Put this short version on cards and listing pages:
 
 ## Keep It Current: how it works
 
+The full subscriber rules, tier lists, update note, reminder and check-cycle process are in `09-keep-it-current.md`.
+
 ### What gets checked
 
 For each subscribed pack, the named sources are listed on its provenance page. For example:

@@ -69,6 +69,8 @@ Wrong or out-of-date fact we missed? Tell us. We check it against the official s
 
 ## 1. Keep It Current (four plans)
 
+How the plans work for subscribers, including the packs in each tier, the check cycles, the update note and the 14-day reminder, is in `09-keep-it-current.md`.
+
 ### 1.1 Payhip fields
 
 | Plan | Exact title | Price | Summary |

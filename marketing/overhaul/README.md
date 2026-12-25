@@ -23,6 +23,7 @@ This folder holds the full strategy, copy, processes and plans for moving UK Pro
 | [06-operations-scaling.md](06-operations-scaling.md) | Provenance template, check routine, change triage, SLAs, custom delivery, tools, Terms checklist | Run the trust layer without it taking over |
 | [07-90-day-plan.md](07-90-day-plan.md) | One-page business plan, three realistic scenarios, 90-day plan by phase, KPI dashboard, risks | Run the next 90 days |
 | [08-new-listings.md](08-new-listings.md) | Final Payhip and Gumroad copy for Keep It Current, Tailored Edition and Pack Check, with licence, refund and Terms of sale text | Create the new listings after Jamie confirms |
+| [09-keep-it-current.md](09-keep-it-current.md) | How Keep It Current works for subscribers: packs by tier, two six-month checks a year, update note and worked example, 14-day reminder, mid-year changes, check-cycle process, limits, decisions | Approve the coverage rules, then use it to fulfil Keep It Current |
 | [pricing-model.csv](pricing-model.csv) | Every offer, licence, price, billing and status | Spreadsheet import |
 | [90-day-plan.csv](90-day-plan.csv) | 42 tasks with owner, impact, effort, priority score, metric, dependency | Project tracking |
 
