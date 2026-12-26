@@ -19,7 +19,7 @@ West Midlands opened 15 Dec 2026, deadline 14 Mar 2027. East of England opens 15
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 2. All of England from 15 November 2027
 
@@ -36,7 +36,7 @@ Nine regions open from 15 December 2026, one a month. The first deadline is 14 M
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 3. The duty date is the day after the deadline
 
@@ -53,7 +53,7 @@ The legal duty starts the day after your region's deadline. Once it starts, coun
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 4. The fee is pro-rated during the rollout
 
@@ -70,7 +70,7 @@ The fee is £65 per property per year, pro-rated during the rollout and not subj
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 5. The 28-day rule for outstanding details
 
@@ -87,7 +87,7 @@ Register and pay first, then add outstanding tenancy, safety and energy details.
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 6. Updates also have a 28-day clock
 
@@ -104,7 +104,7 @@ When details change or a certificate expires, update the record within 28 days b
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 7. Your agent can help with the details
 
@@ -121,7 +121,7 @@ Once you have the property registration number and it is occupied, ask your agen
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 8. Joint landlords must each register
 
@@ -138,7 +138,7 @@ One of you registers the property and invites the other joint landlords. Each jo
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 9. HMOs: one property, one registration
 
@@ -155,7 +155,7 @@ If the property has an HMO licence, register the whole property once, not each r
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## 10. The kit and the free checker
 
@@ -172,7 +172,7 @@ You get a PDF guide, editable tracker for 1 to 5 properties, 12-month calendar, 
 
 **Price and link**
 
-£29 one-off: https://payhip.com/UKProdigital
+£29 one-off: https://payhip.com/b/0uCeY
 
 ## Hook character counts
 

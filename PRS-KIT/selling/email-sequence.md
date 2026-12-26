@@ -196,7 +196,7 @@ That is a lot to hold in your head. The PRS Database Landlord Kit includes an ed
 
 The kit is £29 one-off. You get the PDF guide, the tracker for Excel or Google Sheets, a 12-month calendar, copy-ready letters and emails, and 50+ FAQs. No subscription, no renewal for the kit and no promised updates.
 
-[Button: Get the kit on Payhip, £29](https://payhip.com/UKProdigital)
+[Button: Get the kit on Payhip, £29](https://payhip.com/b/0uCeY)
 
 Jamie
 UK Pro Digital
