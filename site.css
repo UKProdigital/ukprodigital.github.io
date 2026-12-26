@@ -570,4 +570,6 @@ a.card:hover h2 a { color: var(--brass-dark); }
 @media print {
   .site-header, .site-footer, .signup-band, .actions { display: none; }
   body { background: #fff; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  .pack-cta { break-inside: avoid; }
 }
