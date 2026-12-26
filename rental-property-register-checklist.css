@@ -1,0 +1,217 @@
+/* Page styles for rental-property-register-checklist.html.
+   Uses the shared colours and fonts from site.css. Print rules hide the site
+   header, footer, signup form and pack block so the checklist prints clean. */
+
+.rg-hero-actions { margin-top: 24px; margin-bottom: 6px; }
+.rg-content { padding-top: 44px; padding-bottom: 52px; }
+
+.sheet {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: 34px 38px 30px;
+}
+.sheet-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  gap: 10px 28px;
+  align-items: end;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+.sheet-top .kicker { margin-bottom: 10px; }
+.sheet-top h2 { font-size: clamp(27px, 3vw, 37px); line-height: 1.1; margin: 0; }
+.sheet-top .fine { margin: 0; }
+.sheet h3 { font-size: 23px; margin: 32px 0 8px; }
+.sheet h4 { font-family: var(--serif); font-weight: 600; font-size: 19px; line-height: 1.25; margin: 0 0 4px; color: var(--ink); }
+.sheet p, .sheet li { font-size: 16.5px; }
+
+.rg-box {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brass);
+  padding: 18px 22px;
+  margin: 18px 0;
+}
+.rg-box h3 {
+  margin: 0 0 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass-dark);
+}
+.rg-box ul { margin: 0; padding-left: 20px; }
+.rg-box li { margin-bottom: 5px; }
+
+.rg-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 15.5px; }
+.rg-table th {
+  background: var(--navy);
+  color: var(--cream);
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.rg-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.rg-table tbody tr:nth-child(even) td { background: #faf6ee; }
+.rg-now {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--brass);
+  color: var(--navy-deep);
+  padding: 2px 6px;
+  margin-left: 6px;
+  border-radius: 2px;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+
+.rg-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+.rg-card { border: 1px solid var(--line); background: #fff; padding: 16px 18px 14px; }
+.rg-card h3 {
+  margin: 0 0 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass-dark);
+}
+.rg-card ul { margin: 0; padding-left: 18px; }
+.rg-card li { font-size: 16px; margin-bottom: 4px; }
+.rg-card p { font-size: 16px; margin: 0 0 8px; }
+.rg-card p:last-child { margin-bottom: 0; }
+
+.rg-alert {
+  background: var(--cream);
+  border: 1px solid var(--brass);
+  border-left: 4px solid var(--brass);
+  padding: 16px 20px 14px;
+  margin: 18px 0;
+}
+.rg-alert h3 {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass-dark);
+}
+.rg-alert p { margin: 0; }
+
+.rg-duty { color: #33312c; }
+.rg-duty strong { color: var(--navy); }
+
+.rg-days { list-style: none; padding: 0; margin: 16px 0 22px; }
+.rg-days li {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  column-gap: 14px;
+  border-top: 1px solid var(--line);
+  padding: 15px 0 12px;
+}
+.rg-day {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.rg-days h4 { grid-column: 2; }
+.rg-days p { grid-column: 2; margin: 0 0 4px; color: #33312c; }
+.rg-days p.rg-done { font-size: 14.5px; color: var(--muted); }
+.rg-done strong { color: var(--navy); }
+.rg-done span { font-style: italic; }
+
+.rg-fields { columns: 2; column-gap: 30px; list-style: none; padding: 0 !important; margin: 8px 0 0; }
+.rg-fields li {
+  break-inside: avoid;
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+.rg-fields li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 5px;
+  height: 5px;
+  background: var(--brass);
+}
+
+.rg-sources { margin: 0 0 10px; padding-left: 20px; }
+.rg-sources li { font-size: 15.5px; margin-bottom: 6px; word-break: break-word; }
+
+.rg-after { padding-top: 40px; padding-bottom: 56px; }
+.rg-after .pack-cta { margin-top: 0; }
+.rg-after .pack-promise {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brass);
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #33312c;
+}
+.rg-after .pack-cta .actions { margin-top: 10px; }
+
+@media (max-width: 700px) {
+  .sheet { padding: 22px 18px 20px; }
+  .sheet-top { grid-template-columns: 1fr; gap: 8px; }
+  .rg-cols { grid-template-columns: 1fr; }
+  .rg-fields { columns: 1; }
+  .rg-days li { grid-template-columns: 1fr; row-gap: 6px; }
+  .rg-days h4, .rg-days p { grid-column: 1; }
+  .rg-alert { padding: 14px 16px 12px; }
+  .rg-box { padding: 16px 16px 12px; }
+  .rg-after { padding-top: 30px; padding-bottom: 42px; }
+}
+
+@media print {
+  .site-header, .site-footer, .signup-band, .rg-hero-actions, .no-print, .back-link { display: none !important; }
+  html, body { background: #fff !important; }
+  .page-hero { padding: 0 0 12px; border-bottom: 1px solid #999; }
+  .page-hero h1 { font-size: 24pt; margin-bottom: 8px; }
+  .page-hero .lede { font-size: 11pt; margin-bottom: 10px; }
+  .page-hero .facts { border-top: 0; padding-top: 0; margin-top: 8px; font-size: 9pt; }
+  .content { padding: 16px 0 0; }
+  .content-inner { max-width: none; padding: 0; }
+  .sheet { border: 0; padding: 0; background: #fff; }
+  .sheet-top { border-bottom: 1px solid #999; }
+  .sheet h3 { margin-top: 18pt; }
+  .rg-box, .rg-alert, .rg-card { background: #fff !important; }
+  .rg-days li, .rg-cols, .rg-alert, .rg-box, .rg-card, .rg-sources { break-inside: avoid; }
+  .sheet h3 { break-after: avoid; }
+  .sheet h4 { break-after: avoid; }
+  .rg-table { min-width: 0; font-size: 10pt; }
+  .rg-table tr { break-inside: avoid; }
+  .rg-table thead { display: table-header-group; }
+  .rg-table th {
+    background: #14263d !important;
+    color: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .rg-now { background: #a8834d !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .rg-day { background: #14263d !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: #000; text-decoration: none; }
+  .table-scroll { overflow: visible; border: 0; }
+}
